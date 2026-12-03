@@ -13,7 +13,7 @@ class Links(HTMLParser):
    if key in a:self.links.append(a[key])
 class SiteChecks(unittest.TestCase):
  def test_pages_are_reachable(self):
-  for page in ['about','services','individual','marathons','menu','consultation','analyses','reviews','nutrition','diary','articles','food','faq','contacts','events','club','retreats','documents','checkout']:
+  for page in ['about','services','individual','marathons','menu','consultation','analyses','reviews','nutrition','diary','articles','food','faq','contacts','events','club','retreats','documents','questionnaire-marathon']:
    self.assertTrue((ROOT/f'{page}.html').exists(),page)
  def test_links_and_images_resolve(self):
   for path in ROOT.glob('*.html'):
@@ -34,8 +34,8 @@ class SiteChecks(unittest.TestCase):
    html=page.read_text()
    buttons.append(re.search(r'<button class="menu-toggle".*?</button>',html).group())
    self.assertEqual(html.count('id="mobile-menu"'),1,page.name)
-   self.assertIn('ui.js?v=20261111-mobile-top2',html,page.name)
-   self.assertIn('luxury.css?v=20261203-v4',html,page.name)
+   self.assertIn('ui.js?v=20261204-v1',html,page.name)
+   self.assertIn('luxury.css?v=20261204-v1',html,page.name)
   self.assertEqual(len(set(buttons)),1)
   self.assertNotIn('home-fashion',(ROOT/'index.html').read_text())
   self.assertIn('assets/alena-about-20261203.jpg',(ROOT/'about.html').read_text())
@@ -79,7 +79,22 @@ class SiteChecks(unittest.TestCase):
    circles.extend(re.findall(r'<figure class="journal-video circle-video">.*?</figure>',html))
   self.assertEqual(len(circles),8)
   for circle in circles:self.assertIn('<video controls ',circle)
- def test_payment_never_collects_in_browser(self):
-  if not (ROOT/'commerce.js').exists():self.fail('checkout not implemented')
-  js=(ROOT/'commerce.js').read_text();self.assertNotIn('localStorage',js);self.assertNotIn('cardNumber',js)
+ def test_single_marathon_application(self):
+  for retired in ['checkout.html','questionnaires.html','questionnaire-individual.html']:
+   self.assertFalse((ROOT/retired).exists())
+   for page in ROOT.glob('*.html'):
+    self.assertNotIn('href="'+retired,page.read_text(),page.name)
+  schema=json.loads((ROOT/'questionnaires/marathon.json').read_text())
+  ids={f['id'] for section in schema['sections'] for f in section['fields']}
+  self.assertTrue({'name','age','weight','height','experience','duration'}.issubset(ids))
+  html=(ROOT/'questionnaire-marathon.html').read_text()
+  self.assertIn('id="marathon-form"',html)
+  self.assertNotIn('intake.js',html)
+  self.assertNotIn('app.js',html)
+ def test_recipe_images_are_individual_and_lazy(self):
+  recipes=json.loads((ROOT/'recipes.json').read_text());self.assertEqual(len(recipes),100)
+  self.assertFalse(any('image_cell' in x for x in recipes))
+  for x in recipes:self.assertTrue((ROOT/x['image']).exists())
+  self.assertNotIn('recipe-atlas',(ROOT/'food.html').read_text())
+  self.assertEqual(len(re.findall(r'<img class="recipe-photo"[^>]*loading="lazy"',(ROOT/'food.html').read_text())),100)
 if __name__=='__main__':unittest.main()

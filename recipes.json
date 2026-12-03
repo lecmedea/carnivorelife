@@ -617,8 +617,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 0
+    "image": "assets/recipes/striploin-photo.webp"
   },
   {
     "slug": "beef-cheeks",
@@ -644,8 +643,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 1
+    "image": "assets/recipes/beef-cheeks-photo.webp"
   },
   {
     "slug": "short-ribs",
@@ -670,8 +668,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 2
+    "image": "assets/recipes/short-ribs-photo.webp"
   },
   {
     "slug": "beef-tongue",
@@ -697,8 +694,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 3
+    "image": "assets/recipes/beef-tongue-photo.webp"
   },
   {
     "slug": "beef-heart-strips",
@@ -723,8 +719,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 4
+    "image": "assets/recipes/beef-heart-strips-photo.webp"
   },
   {
     "slug": "marrow-bones",
@@ -748,8 +743,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 5
+    "image": "assets/recipes/marrow-bones-photo.webp"
   },
   {
     "slug": "beef-rolls-cheese",
@@ -775,8 +769,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 6
+    "image": "assets/recipes/beef-rolls-cheese-photo.webp"
   },
   {
     "slug": "beef-egg-soup",
@@ -802,8 +795,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 7
+    "image": "assets/recipes/beef-egg-soup-photo.webp"
   },
   {
     "slug": "beef-crisps",
@@ -827,8 +819,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 8
+    "image": "assets/recipes/beef-crisps-photo.webp"
   },
   {
     "slug": "beef-patties-butter",
@@ -853,8 +844,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 9
+    "image": "assets/recipes/beef-patties-butter-photo.webp"
   },
   {
     "slug": "beef-rib-roast",
@@ -879,8 +869,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 10
+    "image": "assets/recipes/beef-rib-roast-photo.webp"
   },
   {
     "slug": "beef-cream-slices",
@@ -906,8 +895,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 11
+    "image": "assets/recipes/beef-cream-slices-photo.webp"
   },
   {
     "slug": "beef-oxtail",
@@ -932,8 +920,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 12
+    "image": "assets/recipes/beef-oxtail-photo.webp"
   },
   {
     "slug": "beef-breakfast-skillet",
@@ -959,8 +946,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 13
+    "image": "assets/recipes/beef-breakfast-skillet-photo.webp"
   },
   {
     "slug": "beef-terrine",
@@ -987,8 +973,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-1.webp",
-    "image_cell": 14
+    "image": "assets/recipes/beef-terrine-photo.webp"
   },
   {
     "slug": "pork-chops",
@@ -1013,8 +998,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 0
+    "image": "assets/recipes/pork-chops-photo.webp"
   },
   {
     "slug": "pork-tenderloin",
@@ -1039,8 +1023,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 1
+    "image": "assets/recipes/pork-tenderloin-photo.webp"
   },
   {
     "slug": "pork-ribs",
@@ -1065,8 +1048,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 2
+    "image": "assets/recipes/pork-ribs-photo.webp"
   },
   {
     "slug": "pulled-pork",
@@ -1091,8 +1073,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 3
+    "image": "assets/recipes/pulled-pork-photo.webp"
   },
   {
     "slug": "pork-meatloaf",
@@ -1118,8 +1099,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 4
+    "image": "assets/recipes/pork-meatloaf-photo.webp"
   },
   {
     "slug": "pork-schnitzel",
@@ -1146,8 +1126,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 5
+    "image": "assets/recipes/pork-schnitzel-photo.webp"
   },
   {
     "slug": "pork-neck",
@@ -1172,8 +1151,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 6
+    "image": "assets/recipes/pork-neck-photo.webp"
   },
   {
     "slug": "pork-skin-cracklings",
@@ -1198,8 +1176,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 7
+    "image": "assets/recipes/pork-skin-cracklings-photo.webp"
   },
   {
     "slug": "lamb-chops",
@@ -1224,8 +1201,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 8
+    "image": "assets/recipes/lamb-chops-photo.webp"
   },
   {
     "slug": "lamb-shank",
@@ -1250,8 +1226,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 9
+    "image": "assets/recipes/lamb-shank-photo.webp"
   },
   {
     "slug": "lamb-breast",
@@ -1276,8 +1251,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 10
+    "image": "assets/recipes/lamb-breast-photo.webp"
   },
   {
     "slug": "lamb-kofta",
@@ -1302,8 +1276,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 11
+    "image": "assets/recipes/lamb-kofta-photo.webp"
   },
   {
     "slug": "lamb-shoulder",
@@ -1328,8 +1301,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 12
+    "image": "assets/recipes/lamb-shoulder-photo.webp"
   },
   {
     "slug": "veal-cutlets",
@@ -1355,8 +1327,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 13
+    "image": "assets/recipes/veal-cutlets-photo.webp"
   },
   {
     "slug": "lamb-liver",
@@ -1382,8 +1353,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-2.webp",
-    "image_cell": 14
+    "image": "assets/recipes/lamb-liver-photo.webp"
   },
   {
     "slug": "chicken-thighs",
@@ -1408,8 +1378,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 0
+    "image": "assets/recipes/chicken-thighs-photo.webp"
   },
   {
     "slug": "chicken-drumsticks",
@@ -1435,8 +1404,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 1
+    "image": "assets/recipes/chicken-drumsticks-photo.webp"
   },
   {
     "slug": "chicken-breast-cream",
@@ -1462,8 +1430,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 2
+    "image": "assets/recipes/chicken-breast-cream-photo.webp"
   },
   {
     "slug": "chicken-cheese-rolls",
@@ -1489,8 +1456,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 3
+    "image": "assets/recipes/chicken-cheese-rolls-photo.webp"
   },
   {
     "slug": "chicken-bacon-bites",
@@ -1515,8 +1481,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 4
+    "image": "assets/recipes/chicken-bacon-bites-photo.webp"
   },
   {
     "slug": "chicken-meatballs-broth",
@@ -1542,8 +1507,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 5
+    "image": "assets/recipes/chicken-meatballs-broth-photo.webp"
   },
   {
     "slug": "chicken-hearts",
@@ -1569,8 +1533,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 6
+    "image": "assets/recipes/chicken-hearts-photo.webp"
   },
   {
     "slug": "chicken-gizzards",
@@ -1596,8 +1559,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 7
+    "image": "assets/recipes/chicken-gizzards-photo.webp"
   },
   {
     "slug": "chicken-souffle",
@@ -1624,8 +1586,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 8
+    "image": "assets/recipes/chicken-souffle-photo.webp"
   },
   {
     "slug": "turkey-patties",
@@ -1650,8 +1611,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 9
+    "image": "assets/recipes/turkey-patties-photo.webp"
   },
   {
     "slug": "turkey-thigh",
@@ -1676,8 +1636,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 10
+    "image": "assets/recipes/turkey-thigh-photo.webp"
   },
   {
     "slug": "duck-legs",
@@ -1702,8 +1661,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 11
+    "image": "assets/recipes/duck-legs-photo.webp"
   },
   {
     "slug": "duck-breast",
@@ -1727,8 +1685,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 12
+    "image": "assets/recipes/duck-breast-photo.webp"
   },
   {
     "slug": "quail-butter",
@@ -1753,8 +1710,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 13
+    "image": "assets/recipes/quail-butter-photo.webp"
   },
   {
     "slug": "chicken-egg-cups",
@@ -1780,8 +1736,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-3.webp",
-    "image_cell": 14
+    "image": "assets/recipes/chicken-egg-cups-photo.webp"
   },
   {
     "slug": "salmon-butter",
@@ -1806,8 +1761,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 0
+    "image": "assets/recipes/salmon-butter-photo.webp"
   },
   {
     "slug": "trout-parcels",
@@ -1833,8 +1787,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 1
+    "image": "assets/recipes/trout-parcels-photo.webp"
   },
   {
     "slug": "cod-cream",
@@ -1860,8 +1813,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 2
+    "image": "assets/recipes/cod-cream-photo.webp"
   },
   {
     "slug": "mackerel-oven",
@@ -1886,8 +1838,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 3
+    "image": "assets/recipes/mackerel-oven-photo.webp"
   },
   {
     "slug": "sea-bass",
@@ -1912,8 +1863,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 4
+    "image": "assets/recipes/sea-bass-photo.webp"
   },
   {
     "slug": "halibut-steaks",
@@ -1938,8 +1888,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 5
+    "image": "assets/recipes/halibut-steaks-photo.webp"
   },
   {
     "slug": "shrimp-butter",
@@ -1964,8 +1913,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 6
+    "image": "assets/recipes/shrimp-butter-photo.webp"
   },
   {
     "slug": "scallops",
@@ -1990,8 +1938,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 7
+    "image": "assets/recipes/scallops-photo.webp"
   },
   {
     "slug": "mussels-cream",
@@ -2017,8 +1964,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 8
+    "image": "assets/recipes/mussels-cream-photo.webp"
   },
   {
     "slug": "squid-butter",
@@ -2043,8 +1989,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 9
+    "image": "assets/recipes/squid-butter-photo.webp"
   },
   {
     "slug": "salmon-patties",
@@ -2097,8 +2042,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 11
+    "image": "assets/recipes/tuna-egg-bake-photo.webp"
   },
   {
     "slug": "sardine-omelette",
@@ -2124,8 +2068,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 12
+    "image": "assets/recipes/sardine-omelette-photo.webp"
   },
   {
     "slug": "fish-broth-soup",
@@ -2152,8 +2095,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 13
+    "image": "assets/recipes/fish-broth-soup-photo.webp"
   },
   {
     "slug": "salmon-egg-roll",
@@ -2180,8 +2122,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-4.webp",
-    "image_cell": 14
+    "image": "assets/recipes/salmon-egg-roll-photo.webp"
   },
   {
     "slug": "baked-eggs-cream",
@@ -2207,8 +2148,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 0
+    "image": "assets/recipes/baked-eggs-cream-photo.webp"
   },
   {
     "slug": "egg-custard",
@@ -2234,8 +2174,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 1
+    "image": "assets/recipes/egg-custard-photo.webp"
   },
   {
     "slug": "scrambled-eggs",
@@ -2261,8 +2200,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 2
+    "image": "assets/recipes/scrambled-eggs-photo.webp"
   },
   {
     "slug": "bacon-egg-cups",
@@ -2287,8 +2225,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 3
+    "image": "assets/recipes/bacon-egg-cups-photo.webp"
   },
   {
     "slug": "cheese-crisps",
@@ -2311,8 +2248,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 4
+    "image": "assets/recipes/cheese-crisps-photo.webp"
   },
   {
     "slug": "halloumi",
@@ -2336,8 +2272,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 5
+    "image": "assets/recipes/halloumi-photo.webp"
   },
   {
     "slug": "egg-cheese-souffle",
@@ -2363,8 +2298,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 6
+    "image": "assets/recipes/egg-cheese-souffle-photo.webp"
   },
   {
     "slug": "cottage-cheese-bake",
@@ -2391,8 +2325,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 7
+    "image": "assets/recipes/cottage-cheese-bake-photo.webp"
   },
   {
     "slug": "cheese-flatbread",
@@ -2417,8 +2350,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 8
+    "image": "assets/recipes/cheese-flatbread-photo.webp"
   },
   {
     "slug": "beef-bone-broth",
@@ -2443,8 +2375,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 9
+    "image": "assets/recipes/beef-bone-broth-photo.webp"
   },
   {
     "slug": "chicken-broth",
@@ -2469,8 +2400,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 10
+    "image": "assets/recipes/chicken-broth-photo.webp"
   },
   {
     "slug": "beef-aspic",
@@ -2495,8 +2425,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 11
+    "image": "assets/recipes/beef-aspic-photo.webp"
   },
   {
     "slug": "pork-rillettes",
@@ -2522,8 +2451,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 12
+    "image": "assets/recipes/pork-rillettes-photo.webp"
   },
   {
     "slug": "beef-egg-broth-custard",
@@ -2549,8 +2477,7 @@
     "original": true,
     "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
     "source_name": "FoodSafety.gov: температуры готовности",
-    "image": "assets/recipes/carnivore-atlas-5.webp",
-    "image_cell": 13
+    "image": "assets/recipes/beef-egg-broth-custard-photo.webp"
   },
   {
     "slug": "egg-butter-spread",

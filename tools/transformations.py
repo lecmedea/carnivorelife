@@ -8,7 +8,7 @@ def transformations():
   counter+=1
   x,y,w,h=box
   fit='meet' if cls in ['then','now'] and w/h<.45 else 'slice'
-  return f'<figure class="transformation-photo {cls}"><svg viewBox="{x} {y} {w} {h}" preserveAspectRatio="xMidYMid {fit}" role="img" aria-label="{escape(label,quote=True)}"><defs><clipPath id="archive-crop-{counter}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath></defs><image clip-path="url(#archive-crop-{counter})" href="assets/transformations/story-{source}.jpg" x="0" y="0" width="1280" height="1280"/></svg><figcaption>{label}</figcaption></figure>'
+  return f'<figure class="transformation-photo {cls}"><svg viewBox="{x} {y} {w} {h}" preserveAspectRatio="xMidYMid {fit}" role="img" aria-label="{escape(label,quote=True)}"><defs><clipPath id="archive-crop-{counter}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath></defs><image data-src="assets/transformations/story-{source}.webp" clip-path="url(#archive-crop-{counter})" x="0" y="0" width="1280" height="1280"/></svg><figcaption>{label}</figcaption></figure>'
 
  groups=[
   (1,[(8,8,628,1256),(644,8,628,1264)],[]),

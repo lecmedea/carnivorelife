@@ -45,7 +45,7 @@ def cards(items):
 def service_card(s,i):
  price=s.get('price_range') or ('Стоимость — '+str(s['price'])+' ₽' if s['price'] else 'Условия — лично')
  return f'<article class="editorial-card service-tile"><img class="service-scene-thumb" src="assets/services/alena-{s["id"]}.webp" alt="{SERVICE_SCENES[s["id"]]}" width="512" height="512" loading="lazy"><span class="eyebrow">0{i} / {s["eyebrow"]}</span><h3>{s["title"]}</h3><p>{s["intro"]}</p><span class="price">{price}</span>{link(s["id"]+".html","Подробнее")}</article>'
-NAV_GROUPS=[('index','Главная','home',[]),('about','Обо мне','person',[]),('services','Услуги','diamond',[('individual','Сопровождение'),('marathons','Марафоны'),('menu','Меню питания'),('consultation','Консультация'),('analyses','Анализы'),('checkout','Оформление'),('questionnaires','Анкеты'),('questionnaire-individual','Личная анкета'),('questionnaire-marathon','Анкета марафона')]),('reviews','Отзывы','gallery',[]),('events','Афиша','calendar',[]),('club','Клуб','spark',[]),('retreats','Ретриты','diamond',[]),('nutrition','О питании','leaf',[]),('food','Что мы едим','food',[]),('diary','Дневник','book',[]),('articles','Статьи','document',[]),('faq','Вопросы','question',[]),('contacts','Контакты','phone',[('documents','Документы'),('privacy','Приватность'),('consent','Согласие')])]
+NAV_GROUPS=[('index','Главная','home',[]),('about','Обо мне','person',[]),('services','Услуги','diamond',[('individual','Сопровождение'),('marathons','Марафоны'),('menu','Меню питания'),('consultation','Консультация'),('analyses','Анализы'),('questionnaire-marathon','Анкета марафона')]),('reviews','Отзывы','gallery',[]),('events','Афиша','calendar',[]),('club','Клуб','spark',[]),('retreats','Ретриты','diamond',[]),('nutrition','О питании','leaf',[]),('food','Что мы едим','food',[]),('diary','Дневник','book',[]),('articles','Статьи','document',[]),('faq','Вопросы','question',[]),('contacts','Контакты','phone',[('documents','Документы'),('privacy','Приватность'),('consent','Согласие')])]
 SUBPAGE_ICONS={'individual':'person','marathons':'calendar','menu':'food','consultation':'question','analyses':'spark','checkout':'shield','privacy':'shield','consent':'shield'}
 def header(current=''):
  def item(p,t,symbol):
@@ -85,7 +85,7 @@ for s in services:
  body=hero(s['eyebrow'],s['title'],s['intro'],s['id'])
  body+=section('Как это <em>устроено.</em>','<ol class="steps">'+''.join(f'<li><span>0{i}</span><p>{text}</p></li>' for i,text in enumerate(s['items'],1))+'</ol>')
  if s['id']=='analyses':body+=section('Вопросы, с которыми<br>можно <em>пойти к врачу.</em>','<p>В прошедших марафонах я бесплатно помогала участникам разобраться в обозначениях показателей и подготовить вопросы специалисту. Это мой рассказ о работе в группе, а не отзыв клиента и не медицинское заключение.</p><p>Образовательная консультация — 500–2 500 ₽. Итоговая стоимость зависит от согласованного объёма.</p>')
- body+=section('Следующий шаг',f'<p>Уточним запрос, длительность, объём и стоимость до начала работы.</p>{link("checkout.html?service="+s["id"],"Выбрать услугу","button primary")} '+link(MAX,'Задать вопрос'))
+ body+=section('Следующий шаг',f'<p>Уточним запрос, длительность, объём и стоимость до начала работы.</p>{link("questionnaire-marathon.html" if s["id"]=="marathons" else MAX,"Подать заявку на марафон" if s["id"]=="marathons" else "Обсудить услугу","button primary")} '+link(MAX,'Задать вопрос'))
  body+=note('Сопровождение и образовательные консультации не заменяют медицинскую помощь. При противопоказаниях формат может не подойти; порядок отказа и возврата определяется условиями услуги.')
  add(s['id'],s['title'],s['intro'],body)
 add('reviews','Отзывы и результаты','Галерея скриншотов отзывов участников марафонов и сопровождения Алёны.','<section class="salon-intro"><div class="eyebrow">ГАЛЕРЕЯ ЖИВЫХ ИСТОРИЙ</div><h1>Слова, которые<br><em>остаются после Вас</em></h1></section>'+reviews_markup()+note('Имена, аватары и отдельные личные сведения в скриншотах закрыты. Несколько скриншотов могут быть фрагментами одного сообщения. Опыт каждого человека индивидуален.')+cta('Пора написать<br><em>свою историю.</em>')+'<section class="palace-hearth" aria-label="Венецианский камин"><img src="assets/palace-fireplace-cutout.webp" alt="Резной мраморный камин со львом и позолотой" width="1536" height="1024" loading="lazy"><video class="hearth-fire" muted loop playsinline preload="none" poster="assets/real-fire-poster.jpg" aria-label="Настоящий огонь в камине" data-src="assets/real-fire.mp4"></video><button class="fire-toggle" type="button" hidden>Включить огонь</button><span class="hearth-glow" aria-hidden="true"></span></section><p class="fire-credit">Видео огня: <a href="https://commons.wikimedia.org/wiki/File:Kaminfeuer.webm">Larvis</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Кадрировано, без звука.</p><script src="salon.js?v=20261111-mobile-top2" defer></script>', 'gallery')
@@ -105,8 +105,10 @@ form=link(CONFIG['request_form_url'],'Оставить заявку','button pri
 add('contacts','Контакты и запись','Связаться с Алёной в MAX, записаться на консультацию или уточнить условия сопровождения.',hero('Я НА СВЯЗИ','Начнём<br><em>с разговора.</em>','Пара слов о вас и вашем запросе. Алёна ответит лично и поможет выбрать формат.','emerald')+section('Как вам <em>удобнее.</em>',f'<div class="contact-options">{link(MAX,"Написать в MAX","button primary")}{phone}{link("https://vk.ru/carnivorelife","Написать ВКонтакте","button")}</div>')+section('Заявка на услугу',f'<p>Укажите в сообщении интересующий формат и удобное время для связи. Анализы и сведения о здоровье в общей заявке присылать не нужно.</p>{form}')+note('Анкеты перед оказанием услуги передаются отдельно с соответствующими документами и согласиями.'))
 docs=CONFIG['documents']
 docsbody='<ul class="document-list">'+''.join(f'<li>{link(x["url"],e(x["title"]))}</li>' for x in docs)+'</ul>' if docs else '<p>Документы по выбранной услуге можно запросить у Алёны до оплаты: оферту, политику обработки персональных данных, необходимые согласия и условия возврата.</p>'+link(MAX,'Получить документы','button primary')
-add('documents','Документы и условия','Оферты, согласия и условия оказания услуг Дневника Хищницы.',section('Документы<br>и <em>условия.</em>',docsbody,'ДО ПРИНЯТИЯ РЕШЕНИЯ')+section('Анкеты перед началом работы','<p>Для разных услуг предусмотрены разные анкеты. Способ заполнения и перечень сведений сообщаются после выбора формата. Данные о здоровье не направляются через обычную форму заявки.</p>')+cta())
-add('checkout','Выбрать услугу','Уточнить условия, стоимость и порядок оформления услуги Алёны.',section('Ваш <em>следующий шаг.</em>','<div id="checkout-panel"><p>Выберите услугу, чтобы увидеть условия.</p><label for="service-choice">Формат работы</label><select id="service-choice">'+''.join(f'<option value="{s["id"]}">{s["title"]}</option>' for s in services)+'</select><h2 id="checkout-title"></h2><p id="checkout-description"></p><p id="checkout-price" class="price"></p><div id="checkout-documents"></div><a id="checkout-action" class="button primary" href="'+MAX+'">Уточнить условия в MAX ↗</a><p id="checkout-status" role="status"></p></div>','ЛИЧНО С АЛЁНОЙ')+'<script src="commerce.js" defer></script>')
+add('documents','Документы и условия','Оферты, согласия и условия оказания услуг Дневника Хищницы.',section('Документы<br>и <em>условия.</em>',docsbody,'ДО ПРИНЯТИЯ РЕШЕНИЯ')+section('Анкеты перед началом работы','<p>Для участия в марафоне предусмотрена одна анкета: знакомство, опыт питания и ожидания. Медицинские документы через неё не передаются.</p>')+cta())
+
+from marathon_form import markup as marathon_markup
+add('questionnaire-marathon','Анкета марафона','Заявка на участие: знакомство, опыт питания карнивор и ожидания от марафона.',marathon_markup(ROOT))
 
 from content_pages import add_content
 add_content(ROOT,PAGES,add,section)
@@ -156,6 +158,21 @@ else:
  privacy_slugs=build_privacy_pages()
 for path in ROOT.glob('*.html'):
  text=path.read_text()
+ # Replace retired destinations even in preserved editorial/legal pages.
+ text=text.replace('questionnaire-individual.html','questionnaire-marathon.html').replace('questionnaires.html','questionnaire-marathon.html')
+ text=re.sub(r'href="checkout\.html(?:\?[^"]*)?"', 'href="services.html"',text)
+ for image in ['hero','photo1','photo2','photo3','photo4','photo5']:
+  text=text.replace(image+'.jpg','assets/site/'+image+'.webp')
+ if path.stem=='questionnaire-marathon':
+  text=re.sub(r'<script[^>]*src="(?:app|liquid-physics)\.js[^"]*"[^>]*></script>','',text)
+  text=re.sub(r'<canvas id="liquid"[^>]*></canvas>','',text)
+ if path.stem=='index':
+  text=re.sub(r'(<img class="steak"[^>]*)(>)',lambda m:m[1].replace(' loading="lazy"','')+' fetchpriority="high" decoding="async"'+m[2] if 'fetchpriority=' not in m[1] else m[0],text)
+  if 'id="steak-steam"' not in text:
+   text=re.sub(r'(<img class="steak"[^>]*>)',r'\1<canvas id="steak-steam" aria-hidden="true"></canvas>',text,count=1)
+  if 'src="steak-steam.js' not in text:text=text.replace('</head>','<script src="steak-steam.js?v=20261204-v1" defer></script></head>')
+ if '<image data-src=' in text and 'src="lazy-media.js' not in text:
+  text=text.replace('</head>','<script src="lazy-media.js?v=20261204-v1" defer></script></head>')
  text=re.sub(r'<footer.*?</footer>',footer(),text,flags=re.S)
  if 'class="back-to-top"' not in text:
   text=text.replace('</body>','<button class="back-to-top" type="button" aria-label="Наверх страницы" hidden>'+icon('chevron')+'</button></body>')
@@ -188,8 +205,10 @@ for path in ROOT.glob('*.html'):
  text=text.replace('href="logo.svg"','href="favicon.svg?v=lion-2"') if '<link rel="icon" href="logo.svg"' in text else text
  for asset in ['style.css','luxury.css','icons.css','privacy.css','ui.js','app.js','liquid-physics.js','privacy.js','intake.js','commerce.js','scroll-top.js']:
   text=text.replace('="'+asset+'"','="'+asset+'?v=20261111-mobile-top2"')
- text=text.replace('luxury.css?v=20261111-mobile-top2','luxury.css?v=20261203-v4').replace('app.js?v=20261111-mobile-top2','app.js?v=20261203-v3').replace('liquid-physics.js?v=20261111-mobile-top2','liquid-physics.js?v=20261203-v2').replace('salon.css?v=20261111-mobile-top2','salon.css?v=20261203-v2')
- text=text.replace('style.css?v=20261111-mobile-top2','style.css?v=20261203-v4')
+ text=text.replace('luxury.css?v=20261111-mobile-top2','luxury.css?v=20261204-v1').replace('app.js?v=20261111-mobile-top2','app.js?v=20261204-v1').replace('liquid-physics.js?v=20261111-mobile-top2','liquid-physics.js?v=20261203-v2').replace('salon.css?v=20261111-mobile-top2','salon.css?v=20261203-v2')
+ text=text.replace('style.css?v=20261111-mobile-top2','style.css?v=20261204-v1')
+ text=text.replace('ui.js?v=20261111-mobile-top2','ui.js?v=20261204-v1')
+ text=re.sub(r'(assets/services/alena-(?:marathons|analyses)\.webp)(?:\?v=[^"]*)?',r'\1?v=20261204-v1',text)
  text=text.replace('src="logo.svg"','src="logo.svg?v=lion-2"')
  # Keep repeated builds idempotent, including preserved legacy pages.
  seen_assets=set()
