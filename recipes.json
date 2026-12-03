@@ -2,7 +2,7 @@
   {
     "slug": "ribeye",
     "title": "Рибай со сливочным маслом",
-    "description": "Стейк с румяной корочкой и мясным соком, который остаётся внутри.",
+    "description": "Стейк с румяной корочкой и мясным соком, который остаётся внутри. Рецепт для меню карнивор.",
     "minutes": 20,
     "servings": 2,
     "ingredients": [
@@ -19,12 +19,13 @@
     "tip": "Толщина важнее минут на таймере: проверяйте середину термометром.",
     "source": "https://www.primaledgehealth.com/wp-content/uploads/2021/02/Quick-Start-Guide-to-Carnivory-with-21-Day-Carnivore-Diet-Meal-Plan.pdf",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/ribeye.webp"
+    "image": "assets/recipes/ribeye.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "wings",
     "title": "Хрустящие крылышки",
-    "description": "Золотистая кожица и сочное мясо без мучной панировки.",
+    "description": "Золотистая кожица и сочное мясо без мучной панировки. Рецепт для меню карнивор.",
     "minutes": 55,
     "servings": 2,
     "ingredients": [
@@ -41,12 +42,13 @@
     "tip": "Это упрощённая версия без пармезана, зелени и перца из исходного рецепта.",
     "source": "https://www.primaledgehealth.com/parmesan-chicken-wings/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/wings.webp"
+    "image": "assets/recipes/wings.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "scotch-eggs",
     "title": "Яйца по-шотландски в мясной оболочке",
-    "description": "Плотная говяжья корочка скрывает золотой центр.",
+    "description": "Плотная говяжья корочка скрывает золотой центр. Рецепт для меню карнивор.",
     "minutes": 35,
     "servings": 2,
     "ingredients": [
@@ -63,12 +65,13 @@
     "tip": "Слегка влажные ладони помогают сделать оболочку одинаковой толщины.",
     "source": "https://www.primaledgehealth.com/keto-scotch-eggs/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/scotch-eggs.webp"
+    "image": "assets/recipes/scotch-eggs.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "meatballs",
     "title": "Говяжьи фрикадельки",
-    "description": "Простой мясной ужин с поджаристой поверхностью.",
+    "description": "Простой мясной ужин с поджаристой поверхностью. Рецепт для меню карнивор.",
     "minutes": 30,
     "servings": 2,
     "ingredients": [
@@ -85,12 +88,13 @@
     "tip": "Одинаковый размер помогает фрикаделькам приготовиться одновременно.",
     "source": "https://www.primaledgehealth.com/carnivore-meatballs/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/meatballs.webp"
+    "image": "assets/recipes/meatballs.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "burger",
     "title": "Бургер с яично-сырной булочкой",
-    "description": "Сочная котлета между двумя мягкими золотистыми половинками.",
+    "description": "Сочная котлета между двумя мягкими золотистыми половинками. Рецепт для меню карнивор.",
     "minutes": 30,
     "servings": 2,
     "ingredients": [
@@ -109,12 +113,13 @@
     "tip": "Дайте яичным половинкам постоять две минуты, чтобы они держали форму.",
     "source": "https://www.primaledgehealth.com/carnivore-burger/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/burger.webp"
+    "image": "assets/recipes/burger.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "egg-in-hole",
     "title": "Яйцо в мясном кольце",
-    "description": "Два привычных продукта в одной сковороде.",
+    "description": "Два привычных продукта в одной сковороде. Рецепт для меню карнивор.",
     "minutes": 20,
     "servings": 2,
     "ingredients": [
@@ -132,12 +137,13 @@
     "tip": "Делайте отверстие с запасом: мясо при жарке сокращается.",
     "source": "https://www.primaledgehealth.com/carnivore-egg-in-a-hole/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/egg-in-hole.webp"
+    "image": "assets/recipes/egg-in-hole.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "casserole",
     "title": "Сливочная запеканка с говядиной",
-    "description": "Ровный золотистый верх, нежная середина и насыщенный мясной вкус.",
+    "description": "Ровный золотистый верх, нежная середина и насыщенный мясной вкус. Рецепт для меню карнивор.",
     "minutes": 45,
     "servings": 2,
     "ingredients": [
@@ -156,12 +162,13 @@
     "tip": "Форма небольшого диаметра даёт более высокий и сочный кусок.",
     "source": "https://www.primaledgehealth.com/carnivore-casserole/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/casserole.webp"
+    "image": "assets/recipes/casserole.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "mozzarella-meatballs",
     "title": "Фрикадельки с моцареллой",
-    "description": "Внутри каждой — тягучий сырный центр.",
+    "description": "Внутри каждой — тягучий сырный центр. Рецепт для меню карнивор.",
     "minutes": 30,
     "servings": 2,
     "ingredients": [
@@ -179,12 +186,13 @@
     "tip": "Оставьте вокруг сыра равномерный слой мяса, иначе начинка вытечет.",
     "source": "https://www.primaledgehealth.com/mozzarella-stuffed-meatballs/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/mozzarella-meatballs.webp"
+    "image": "assets/recipes/mozzarella-meatballs.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "stroganoff",
     "title": "Говядина в густом сливочном соусе",
-    "description": "Быстрый вариант строганова с фаршем вместо нарезанного мяса.",
+    "description": "Быстрый вариант строганова с фаршем вместо нарезанного мяса. Рецепт для меню карнивор.",
     "minutes": 25,
     "servings": 2,
     "ingredients": [
@@ -202,12 +210,13 @@
     "tip": "Не кипятите соус слишком бурно, чтобы сохранить его гладкую текстуру.",
     "source": "https://www.primaledgehealth.com/carnivore-stroganoff/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/stroganoff.webp"
+    "image": "assets/recipes/stroganoff.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "organ-pie",
     "title": "Мясной пирог без теста",
-    "description": "Говядина, сердце и печень запекаются в плотный сочный пласт.",
+    "description": "Говядина, сердце и печень запекаются в плотный сочный пласт. Рецепт для меню карнивор.",
     "minutes": 55,
     "servings": 4,
     "ingredients": [
@@ -226,12 +235,13 @@
     "tip": "Остывший пирог режется аккуратнее; разогревайте ломтики в закрытой форме.",
     "source": "https://www.primaledgehealth.com/organ-meat-pie-simple-carnivore-diet-recipe/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/organ-pie.webp"
+    "image": "assets/recipes/organ-pie.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "liver-muffins",
     "title": "Мясные маффины с печенью",
-    "description": "Порционная запеканка с выраженным мясным вкусом.",
+    "description": "Порционная запеканка с выраженным мясным вкусом. Рецепт для меню карнивор.",
     "minutes": 35,
     "servings": 4,
     "ingredients": [
@@ -250,12 +260,13 @@
     "tip": "Не заполняйте формы доверху: сок может перелиться через край.",
     "source": "https://www.primaledgehealth.com/meat-muffins-hidden-liver/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/liver-muffins.webp"
+    "image": "assets/recipes/liver-muffins.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "heart-meatballs",
     "title": "Фрикадельки с говяжьим сердцем",
-    "description": "Плотные, румяные, с глубоким мясным вкусом.",
+    "description": "Плотные, румяные, с глубоким мясным вкусом. Рецепт для меню карнивор.",
     "minutes": 35,
     "servings": 2,
     "ingredients": [
@@ -273,12 +284,13 @@
     "tip": "Используйте фарш с жиром, чтобы сердечная мышца не сделала блюдо сухим.",
     "source": "https://www.primaledgehealth.com/easy-beef-heart-recipe/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/heart-meatballs.webp"
+    "image": "assets/recipes/heart-meatballs.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "chicken-pate",
     "title": "Нежный паштет из куриной печени",
-    "description": "Гладкий паштет без алкоголя и мучных добавок.",
+    "description": "Гладкий паштет без алкоголя и мучных добавок. Рецепт для меню карнивор.",
     "minutes": 30,
     "servings": 4,
     "ingredients": [
@@ -296,12 +308,13 @@
     "tip": "Для особенно нежной текстуры протрите массу через сито.",
     "source": "https://www.primaledgehealth.com/keto-chicken-liver-pate-carnivore-recipe/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/chicken-pate.webp"
+    "image": "assets/recipes/chicken-pate.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "beef-pate",
     "title": "Говяжий паштет под сливочным маслом",
-    "description": "Насыщенный печёночный вкус в мягкой кремовой текстуре.",
+    "description": "Насыщенный печёночный вкус в мягкой кремовой текстуре. Рецепт для меню карнивор.",
     "minutes": 35,
     "servings": 4,
     "ingredients": [
@@ -319,12 +332,13 @@
     "tip": "Нарезайте полностью охлаждённый паштет тёплым сухим ножом.",
     "source": "https://www.primaledgehealth.com/classic-beef-liver-pate/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/beef-pate.webp"
+    "image": "assets/recipes/beef-pate.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "liver-chips",
     "title": "Тонкие печёночные чипсы",
-    "description": "Хрустящие ломтики с интенсивным вкусом.",
+    "description": "Хрустящие ломтики с интенсивным вкусом. Рецепт для меню карнивор.",
     "minutes": 140,
     "servings": 4,
     "ingredients": [
@@ -340,12 +354,13 @@
     "tip": "Это домашняя закуска для холодильного хранения, а не способ длительной консервации.",
     "source": "https://www.primaledgehealth.com/grass-fed-beef-liver-chips/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/liver-chips.webp"
+    "image": "assets/recipes/liver-chips.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "beef-stew",
     "title": "Томлёная говядина в собственном соке",
-    "description": "Крупные кусочки становятся мягкими и легко разделяются вилкой.",
+    "description": "Крупные кусочки становятся мягкими и легко разделяются вилкой. Рецепт для меню карнивор.",
     "minutes": 210,
     "servings": 4,
     "ingredients": [
@@ -363,12 +378,13 @@
     "tip": "Не заливайте мясо большим количеством воды: вкуснее густой мясной сок.",
     "source": "https://www.primaledgehealth.com/carnivore-beef-stew/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/beef-stew.webp"
+    "image": "assets/recipes/beef-stew.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "beef-shank",
     "title": "Говяжья голяшка на кости",
-    "description": "Мягкое мясо и костный мозг в насыщенном бульоне.",
+    "description": "Мягкое мясо и костный мозг в насыщенном бульоне. Рецепт для меню карнивор.",
     "minutes": 240,
     "servings": 4,
     "ingredients": [
@@ -386,12 +402,13 @@
     "tip": "Удобно готовить накануне: после охлаждения соус становится ещё гуще.",
     "source": "https://www.primaledgehealth.com/easy-braised-beef-shank/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/beef-shank.webp"
+    "image": "assets/recipes/beef-shank.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "omelette",
     "title": "Омлет с тремя сырами",
-    "description": "Мягкая яичная складка и расплавленная начинка.",
+    "description": "Мягкая яичная складка и расплавленная начинка. Рецепт для меню карнивор.",
     "minutes": 15,
     "servings": 2,
     "ingredients": [
@@ -410,12 +427,13 @@
     "tip": "Сначала попробуйте сыры: дополнительная соль может не понадобиться.",
     "source": "https://www.primaledgehealth.com/three-cheese-omelette/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/omelette.webp"
+    "image": "assets/recipes/omelette.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "chaffles",
     "title": "Сырные вафли из двух ингредиентов",
-    "description": "Румяные снаружи, мягкие внутри — без муки.",
+    "description": "Румяные снаружи, мягкие внутри — без муки. Рецепт для меню карнивор.",
     "minutes": 15,
     "servings": 2,
     "ingredients": [
@@ -431,12 +449,13 @@
     "tip": "Не укладывайте горячие вафли стопкой: пар размягчит корочку.",
     "source": "https://www.primaledgehealth.com/2-ingredient-chaffle/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/chaffles.webp"
+    "image": "assets/recipes/chaffles.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "pancakes",
     "title": "Тонкие яично-сливочные блинчики",
-    "description": "Нежные блинчики без муки и сладких добавок.",
+    "description": "Нежные блинчики без муки и сладких добавок. Рецепт для меню карнивор.",
     "minutes": 20,
     "servings": 2,
     "ingredients": [
@@ -453,12 +472,13 @@
     "tip": "Небольшой диаметр облегчает переворачивание нежного теста.",
     "source": "https://www.primaledgehealth.com/carnivore-pancakes/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/pancakes.webp"
+    "image": "assets/recipes/pancakes.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "breakfast-muffins",
     "title": "Яичные маффины с мясом и беконом",
-    "description": "Удобный порционный завтрак с румяным верхом.",
+    "description": "Удобный порционный завтрак с румяным верхом. Рецепт для меню карнивор.",
     "minutes": 30,
     "servings": 4,
     "ingredients": [
@@ -476,12 +496,13 @@
     "tip": "Если бекон солёный, сначала обойдитесь без дополнительной соли.",
     "source": "https://www.primaledgehealth.com/carnivore-breakfast-muffins/",
     "source_name": "Primal Edge Health",
-    "image": "assets/recipes/breakfast-muffins.webp"
+    "image": "assets/recipes/breakfast-muffins.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "cevapi",
     "title": "Чевапи: мясные колбаски без оболочки",
-    "description": "Балканская классика в простой версии без растительных добавок.",
+    "description": "Балканская классика в простой версии без растительных добавок. Рецепт для меню карнивор.",
     "minutes": 30,
     "servings": 2,
     "ingredients": [
@@ -499,12 +520,13 @@
     "tip": "Версия адаптирована без чеснока, специй и соуса из исходного рецепта.",
     "source": "https://ketodietapp.com/Blog/lchf/cevapcici-balkan-cevapi-sausages",
     "source_name": "KetoDiet, Великобритания",
-    "image": "assets/recipes/cevapi.webp"
+    "image": "assets/recipes/cevapi.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "sardine-muffins",
     "title": "Яичные чашечки с сардинами",
-    "description": "Рыба, яйцо и сыр запекаются в небольшие золотистые порции.",
+    "description": "Рыба, яйцо и сыр запекаются в небольшие золотистые порции. Рецепт для меню карнивор.",
     "minutes": 25,
     "servings": 2,
     "ingredients": [
@@ -522,12 +544,13 @@
     "tip": "Берите сардины без томатного соуса и растительного масла.",
     "source": "https://ketodietapp.com/Blog/lchf/air-fryer-sardine-egg-cups",
     "source_name": "KetoDiet, Великобритания",
-    "image": "assets/recipes/sardine-muffins.webp"
+    "image": "assets/recipes/sardine-muffins.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "egg-wraps",
     "title": "Яичные рулеты с ростбифом и сыром",
-    "description": "Тонкая белковая оболочка удерживает сочную мясную начинку.",
+    "description": "Тонкая белковая оболочка удерживает сочную мясную начинку. Рецепт для меню карнивор.",
     "minutes": 20,
     "servings": 2,
     "ingredients": [
@@ -546,12 +569,13 @@
     "tip": "В отличие от оригинальной подачи, здесь нет овощей и соусов.",
     "source": "https://ketodietapp.com/Blog/lchf/loaded-egg-white-protein-wrap",
     "source_name": "KetoDiet, Великобритания",
-    "image": "assets/recipes/egg-wraps.webp"
+    "image": "assets/recipes/egg-wraps.webp",
+    "category": "Из первой подборки"
   },
   {
     "slug": "pork-belly",
     "title": "Подчерёвок с хрустящей корочкой",
-    "description": "Медленное запекание сохраняет мягкие слои под румяной кожей.",
+    "description": "Медленное запекание сохраняет мягкие слои под румяной кожей. Рецепт для меню карнивор.",
     "minutes": 180,
     "servings": 4,
     "ingredients": [
@@ -567,6 +591,1990 @@
     "tip": "Кожу важно держать сухой: не поливайте её мясным соком во время запекания.",
     "source": "https://ketoandeat.com/carnivore-pork-belly-recipe/",
     "source_name": "KetoAndEat",
-    "image": "assets/recipes/pork-belly.webp"
+    "image": "assets/recipes/pork-belly.webp",
+    "category": "Из первой подборки"
+  },
+  {
+    "slug": "striploin",
+    "title": "Стриплойн на говяжьем жире",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "2 стейка стриплойн по 250 г",
+      "20 г говяжьего жира",
+      "Соль"
+    ],
+    "steps": [
+      "Обсушите стейки толщиной 2–3 см, посолите.",
+      "Растопите жир в тяжёлой сковороде, обжарьте стейки по 2 минуты с каждой стороны.",
+      "Уменьшите нагрев и доведите центр до 63 °C, переворачивая каждую минуту.",
+      "Оставьте на тёплой тарелке минимум на 3 минуты и нарежьте."
+    ],
+    "tip": "Не прокалывайте стейк вилкой при переворачивании.",
+    "visual": "sliced striploin steak on white plate",
+    "category": "Говядина",
+    "description": "Стриплойн на говяжьем жире — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 0
+  },
+  {
+    "slug": "beef-cheeks",
+    "title": "Томлёные говяжьи щёчки",
+    "minutes": 220,
+    "servings": 2,
+    "ingredients": [
+      "700 г говяжьих щёк",
+      "500 мл мясного бульона без овощей",
+      "20 г топлёного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Срежьте плотные наружные плёнки, обсушите мясо и посолите.",
+      "Обжарьте щёчки на масле до корочки с обеих сторон.",
+      "Влейте горячий бульон, накройте и томите в духовке при 150 °C около 3 часов до лёгкого разделения вилкой.",
+      "Достаньте мясо, уварите жидкость без крышки 10 минут и полейте щёчки."
+    ],
+    "tip": "Если жидкость испаряется, подливайте горячую воду.",
+    "visual": "braised beef cheeks in rich brown jus",
+    "category": "Говядина",
+    "description": "Томлёные говяжьи щёчки — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 1
+  },
+  {
+    "slug": "short-ribs",
+    "title": "Говяжьи рёбрышки в бульоне",
+    "minutes": 210,
+    "servings": 2,
+    "ingredients": [
+      "900 г мясных говяжьих рёбер",
+      "600 мл говяжьего бульона без овощей",
+      "Соль"
+    ],
+    "steps": [
+      "Посолите рёбра, выложите в глубокую форму.",
+      "Влейте бульон до половины высоты мяса и плотно закройте форму.",
+      "Готовьте при 160 °C 2,5–3 часа, пока мясо не станет мягким.",
+      "Снимите крышку и подрумяньте 10 минут при 210 °C."
+    ],
+    "tip": "Выбирайте рёбра с толстым слоем мяса.",
+    "visual": "beef short ribs with browned crust",
+    "category": "Говядина",
+    "description": "Говяжьи рёбрышки в бульоне — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 2
+  },
+  {
+    "slug": "beef-tongue",
+    "title": "Говяжий язык со сливочным маслом",
+    "minutes": 200,
+    "servings": 2,
+    "ingredients": [
+      "1 небольшой говяжий язык около 800 г",
+      "Вода для варки",
+      "30 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Промойте язык, положите в кастрюлю и залейте водой с запасом 4 см.",
+      "После закипания снимите пену и варите на слабом огне 2,5–3 часа до мягкости.",
+      "Переложите горячий язык в холодную воду на 2 минуты и снимите кожу.",
+      "Нарежьте, посолите и прогрейте ломтики в сливочном масле."
+    ],
+    "tip": "Снимайте кожу, пока язык ещё тёплый.",
+    "visual": "sliced cooked beef tongue with butter",
+    "category": "Говядина",
+    "description": "Говяжий язык со сливочным маслом — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 3
+  },
+  {
+    "slug": "beef-heart-strips",
+    "title": "Полоски сердца на сковороде",
+    "minutes": 35,
+    "servings": 2,
+    "ingredients": [
+      "500 г очищенного говяжьего сердца",
+      "25 г говяжьего жира",
+      "Соль"
+    ],
+    "steps": [
+      "Удалите сосуды, плёнки и плотные участки, нарежьте сердце полосками толщиной 5 мм.",
+      "Обсушите и обжаривайте в разогретом жире небольшими порциями 5–7 минут.",
+      "Посолите и проверьте температуру самых толстых кусочков: 71 °C.",
+      "Дайте постоять 3 минуты и подавайте с соком со сковороды."
+    ],
+    "tip": "Не заполняйте сковороду доверху: иначе мясо начнёт тушиться.",
+    "visual": "seared beef heart strips in cast iron",
+    "category": "Говядина",
+    "description": "Полоски сердца на сковороде — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 4
+  },
+  {
+    "slug": "marrow-bones",
+    "title": "Запечённые мозговые косточки",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      "4 продольно распиленные говяжьи мозговые кости около 800 г",
+      "Соль"
+    ],
+    "steps": [
+      "Попросите мясника распилить кости вдоль; уберите костную крошку влажной салфеткой.",
+      "Положите срезом вверх в устойчивую форму и слегка посолите.",
+      "Запекайте при 220 °C 15–20 минут: мозг должен полностью прогреться и начать отделяться от стенок.",
+      "Подавайте сразу, выбирая мягкий мозг маленькой ложкой."
+    ],
+    "tip": "Не передерживайте: растопленный мозг может вытечь в форму.",
+    "visual": "roasted split marrow bones",
+    "category": "Говядина",
+    "description": "Запечённые мозговые косточки — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 5
+  },
+  {
+    "slug": "beef-rolls-cheese",
+    "title": "Говяжьи рулетики с сыром",
+    "minutes": 45,
+    "servings": 2,
+    "ingredients": [
+      "500 г говяжьего тонкого края",
+      "100 г твёрдого сыра",
+      "20 г топлёного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Нарежьте мясо на 6 тонких пластов и слегка отбейте.",
+      "Посолите, положите по брусочку сыра и сверните, закрепив шпажками.",
+      "Обжарьте на масле со всех сторон, переложите в форму.",
+      "Запекайте при 180 °C 15–20 минут до 74 °C в центре начинки; удалите шпажки."
+    ],
+    "tip": "Сыр оставляйте на расстоянии 1 см от края.",
+    "visual": "beef rolls filled with melted cheese",
+    "category": "Говядина",
+    "description": "Говяжьи рулетики с сыром — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 6
+  },
+  {
+    "slug": "beef-egg-soup",
+    "title": "Мясной суп с яичной лентой",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "300 г говяжьего фарша",
+      "700 мл мясного бульона без овощей",
+      "2 яйца",
+      "Соль"
+    ],
+    "steps": [
+      "Разделите фарш лопаткой и готовьте в кастрюле 7–8 минут, до 71 °C.",
+      "Добавьте бульон и доведите до спокойного кипения.",
+      "Взболтайте яйца и влейте тонкой струёй, медленно размешивая.",
+      "Проварите 2–3 минуты до полного схватывания яйца и посолите."
+    ],
+    "tip": "Струя должна быть тонкой, чтобы получились ленты, а не комки.",
+    "visual": "clear beef soup with egg ribbons",
+    "category": "Говядина",
+    "description": "Мясной суп с яичной лентой — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 7
+  },
+  {
+    "slug": "beef-crisps",
+    "title": "Хрустящие лепестки говядины",
+    "minutes": 110,
+    "servings": 2,
+    "ingredients": [
+      "400 г говяжьего фарша",
+      "Соль"
+    ],
+    "steps": [
+      "Посолите фарш и размажьте между двумя листами пергамента слоем 2 мм.",
+      "Снимите верхний лист и переложите мясо на противень.",
+      "Готовьте при 150 °C 30 минут, затем разделите пласт на кусочки и переверните.",
+      "Подсушите ещё 30–50 минут до хруста; перед сушкой мясо должно прогреться до 71 °C."
+    ],
+    "tip": "Проверяйте каждые 10 минут в конце: тонкие края сохнут быстрее.",
+    "visual": "thin crispy beef meat chips",
+    "category": "Говядина",
+    "description": "Хрустящие лепестки говядины — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 8
+  },
+  {
+    "slug": "beef-patties-butter",
+    "title": "Рубленые бифштексы с маслом",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      "500 г говяжьего фарша",
+      "40 г холодного сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Разделите фарш на четыре части, посолите.",
+      "Вложите по 10 г масла внутрь каждой порции и слепите плоские бифштексы без щелей.",
+      "Обжарьте на сухой тяжёлой сковороде по 3 минуты с каждой стороны.",
+      "Уменьшите нагрев и доведите до 71 °C в мясной части."
+    ],
+    "tip": "Используйте фарш с жирностью около 20%.",
+    "visual": "four butter stuffed beef patties",
+    "category": "Говядина",
+    "description": "Рубленые бифштексы с маслом — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 9
+  },
+  {
+    "slug": "beef-rib-roast",
+    "title": "Говядина на ребре в духовке",
+    "minutes": 100,
+    "servings": 2,
+    "ingredients": [
+      "800 г говядины на ребре одним куском",
+      "20 г говяжьего жира",
+      "Соль"
+    ],
+    "steps": [
+      "Посолите мясо и смажьте растопленным жиром.",
+      "Запекайте на решётке при 220 °C 15 минут.",
+      "Уменьшите температуру до 150 °C и готовьте ещё 45–65 минут, до 63 °C в центре.",
+      "Оставьте минимум на 3 минуты, затем отделите мясо от кости и нарежьте."
+    ],
+    "tip": "Время зависит от формы куска: термометр надёжнее таймера.",
+    "visual": "bone in roasted beef rib",
+    "category": "Говядина",
+    "description": "Говядина на ребре в духовке — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 10
+  },
+  {
+    "slug": "beef-cream-slices",
+    "title": "Ломтики говядины в сливках",
+    "minutes": 40,
+    "servings": 2,
+    "ingredients": [
+      "450 г говяжьей вырезки",
+      "150 мл сливок 33%",
+      "20 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Нарежьте мясо поперёк волокон ломтиками толщиной 1 см.",
+      "Обжарьте в масле небольшими порциями, переложите на тарелку.",
+      "Влейте сливки и прогрейте 3–4 минуты до лёгкого загустения.",
+      "Верните мясо, посолите и доведите до 63 °C; оставьте под крышкой на 3 минуты."
+    ],
+    "tip": "Не кипятите соус бурно, чтобы он не расслоился.",
+    "visual": "beef slices in cream sauce",
+    "category": "Говядина",
+    "description": "Ломтики говядины в сливках — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 11
+  },
+  {
+    "slug": "beef-oxtail",
+    "title": "Хвосты в густом мясном соусе",
+    "minutes": 260,
+    "servings": 2,
+    "ingredients": [
+      "1 кг говяжьего хвоста кусочками",
+      "800 мл мясного бульона без овощей",
+      "Соль"
+    ],
+    "steps": [
+      "Обсушите и посолите куски хвоста, подрумяньте в жаровне на собственном жире.",
+      "Влейте бульон почти до верха мяса, накройте.",
+      "Томите при 150 °C около 4 часов, пока мясо не станет отходить от костей.",
+      "Снимите лишний жир с поверхности и уварите соус 10 минут."
+    ],
+    "tip": "Проверяйте уровень бульона раз в час.",
+    "visual": "braised oxtail in glossy sauce",
+    "category": "Говядина",
+    "description": "Хвосты в густом мясном соусе — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 12
+  },
+  {
+    "slug": "beef-breakfast-skillet",
+    "title": "Говядина с яйцами на завтрак",
+    "minutes": 20,
+    "servings": 2,
+    "ingredients": [
+      "300 г говяжьего фарша",
+      "4 яйца",
+      "15 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Обжарьте фарш на масле, разбивая крупные комки, до 71 °C.",
+      "Сделайте четыре углубления и разбейте в них яйца.",
+      "Посолите, накройте и готовьте 5–7 минут до плотных белков и желтков.",
+      "Разделите на две порции и подавайте прямо со сковороды."
+    ],
+    "tip": "Для более нежного яйца добавьте ложку воды под крышку.",
+    "visual": "ground beef skillet with four cooked eggs",
+    "category": "Говядина",
+    "description": "Говядина с яйцами на завтрак — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 13
+  },
+  {
+    "slug": "beef-terrine",
+    "title": "Мясной террин с яйцом",
+    "minutes": 85,
+    "servings": 2,
+    "ingredients": [
+      "600 г говяжьего фарша",
+      "3 сваренных вкрутую яйца",
+      "1 сырое яйцо",
+      "60 г бекона без сахара",
+      "Соль"
+    ],
+    "steps": [
+      "Смешайте фарш, сырое яйцо и соль, застелите небольшую форму беконом.",
+      "Выложите половину фарша, ряд очищенных варёных яиц, затем оставшийся фарш.",
+      "Запекайте при 180 °C 45–55 минут до 74 °C в центре.",
+      "Дайте отдохнуть 15 минут и нарежьте толстыми ломтями."
+    ],
+    "tip": "Слегка уплотните фарш, чтобы вокруг яиц не осталось пустот.",
+    "visual": "sliced beef terrine with boiled egg center",
+    "category": "Говядина",
+    "description": "Мясной террин с яйцом — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-1.webp",
+    "image_cell": 14
+  },
+  {
+    "slug": "pork-chops",
+    "title": "Свиные отбивные на кости",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      "2 свиные отбивные на кости по 280 г",
+      "20 г свиного жира",
+      "Соль"
+    ],
+    "steps": [
+      "Обсушите отбивные толщиной 2–3 см, посолите.",
+      "Разогрейте жир, обжарьте мясо по 3 минуты с каждой стороны.",
+      "Уменьшите нагрев и готовьте до 63 °C внутри, не касаясь термометром кости.",
+      "Дайте отдохнуть минимум 3 минуты."
+    ],
+    "tip": "Толщина кусков должна быть одинаковой.",
+    "visual": "two seared bone in pork chops",
+    "category": "Свинина и баранина",
+    "description": "Свиные отбивные на кости — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 0
+  },
+  {
+    "slug": "pork-tenderloin",
+    "title": "Свиная вырезка в сливочном масле",
+    "minutes": 40,
+    "servings": 2,
+    "ingredients": [
+      "600 г свиной вырезки",
+      "30 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Удалите серебристую плёнку, обсушите и посолите вырезку.",
+      "Обжарьте в половине масла со всех сторон.",
+      "Переложите в форму, добавьте оставшееся масло и готовьте при 180 °C 15–20 минут до 63 °C.",
+      "Выдержите минимум 3 минуты и нарежьте медальонами."
+    ],
+    "tip": "Поливайте ломтики соком из формы.",
+    "visual": "sliced pork tenderloin medallions",
+    "category": "Свинина и баранина",
+    "description": "Свиная вырезка в сливочном масле — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 1
+  },
+  {
+    "slug": "pork-ribs",
+    "title": "Свиные рёбра без сладкой глазури",
+    "minutes": 170,
+    "servings": 2,
+    "ingredients": [
+      "900 г свиных рёбер",
+      "80 мл воды",
+      "Соль"
+    ],
+    "steps": [
+      "Снимите жёсткую плёнку с нижней стороны рёбер, посолите.",
+      "Положите в форму, влейте воду и плотно накройте.",
+      "Запекайте при 160 °C 2–2,5 часа до мягкости.",
+      "Откройте и подрумяньте при 220 °C 10 минут; температура мяса не ниже 63 °C."
+    ],
+    "tip": "Мясо должно легко отделяться, но ещё держаться на костях.",
+    "visual": "plain roasted pork ribs without glaze",
+    "category": "Свинина и баранина",
+    "description": "Свиные рёбра без сладкой глазури — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 2
+  },
+  {
+    "slug": "pulled-pork",
+    "title": "Разобранная свиная лопатка",
+    "minutes": 270,
+    "servings": 2,
+    "ingredients": [
+      "900 г свиной лопатки",
+      "200 мл воды",
+      "Соль"
+    ],
+    "steps": [
+      "Посолите лопатку и положите в небольшую жаровню.",
+      "Влейте воду, плотно накройте крышкой.",
+      "Томите при 150 °C около 4 часов до мягкости и температуры около 90–95 °C.",
+      "Разберите двумя вилками, смешайте с соком из жаровни."
+    ],
+    "tip": "Снимите только избыток жира, оставив немного для сочности.",
+    "visual": "pulled pork in ceramic bowl",
+    "category": "Свинина и баранина",
+    "description": "Разобранная свиная лопатка — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 3
+  },
+  {
+    "slug": "pork-meatloaf",
+    "title": "Свиной мясной хлеб с сыром",
+    "minutes": 70,
+    "servings": 2,
+    "ingredients": [
+      "600 г свиного фарша",
+      "1 яйцо",
+      "100 г твёрдого сыра",
+      "Соль"
+    ],
+    "steps": [
+      "Смешайте фарш, яйцо, соль и половину натёртого сыра.",
+      "Переложите в форму для кекса, разровняйте.",
+      "Запекайте при 180 °C 40–50 минут до 71 °C.",
+      "Посыпьте оставшимся сыром, верните на 5 минут и дайте постоять 10 минут."
+    ],
+    "tip": "Режьте мясной хлеб после отдыха, чтобы он держал форму.",
+    "visual": "pork meatloaf with melted cheese crust",
+    "category": "Свинина и баранина",
+    "description": "Свиной мясной хлеб с сыром — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 4
+  },
+  {
+    "slug": "pork-schnitzel",
+    "title": "Свиной шницель в свиной крошке",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      "400 г свиной корейки без кости",
+      "1 яйцо",
+      "70 г свиных шкварок без добавок",
+      "30 г свиного жира",
+      "Соль"
+    ],
+    "steps": [
+      "Разрежьте корейку на четыре тонких пласта и отбейте до 5 мм.",
+      "Измельчите шкварки, яйцо взболтайте с солью.",
+      "Окуните мясо в яйцо, затем в крошку и жарьте на жире по 3–4 минуты с каждой стороны.",
+      "Проверьте 63 °C в мясе и оставьте минимум на 3 минуты."
+    ],
+    "tip": "Выбирайте шкварки из кожи и соли, без муки и специй.",
+    "visual": "pork schnitzel in crackling crumb",
+    "category": "Свинина и баранина",
+    "description": "Свиной шницель в свиной крошке — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 5
+  },
+  {
+    "slug": "pork-neck",
+    "title": "Свиная шея под крышкой",
+    "minutes": 100,
+    "servings": 2,
+    "ingredients": [
+      "700 г свиной шеи",
+      "150 мл мясного бульона без овощей",
+      "Соль"
+    ],
+    "steps": [
+      "Нарежьте шею кусками по 4 см, посолите.",
+      "Подрумяньте в тяжёлой кастрюле на вытопившемся жире.",
+      "Добавьте бульон, накройте и тушите на слабом огне 70–80 минут до мягкости.",
+      "Снимите крышку и слегка уварите сок; мясо не ниже 63 °C."
+    ],
+    "tip": "Не заливайте мясо полностью: получится более насыщенный соус.",
+    "visual": "tender braised pork neck chunks",
+    "category": "Свинина и баранина",
+    "description": "Свиная шея под крышкой — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 6
+  },
+  {
+    "slug": "pork-skin-cracklings",
+    "title": "Домашние шкварки из кожи",
+    "minutes": 150,
+    "servings": 2,
+    "ingredients": [
+      "500 г свиной кожи без щетины",
+      "Вода для варки",
+      "Соль"
+    ],
+    "steps": [
+      "Проварите кожу в воде 45 минут и удалите избыток мягкого жира с внутренней стороны.",
+      "Нарежьте полосками, тщательно обсушите.",
+      "Выложите на решётку над противнем, посолите и запекайте при 160 °C 60–80 минут.",
+      "Поднимите температуру до 220 °C на 5–10 минут, наблюдая за хрустящей корочкой."
+    ],
+    "tip": "Кожа должна быть совершенно сухой перед запеканием.",
+    "visual": "crispy pork skin cracklings",
+    "category": "Свинина и баранина",
+    "description": "Домашние шкварки из кожи — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 7
+  },
+  {
+    "slug": "lamb-chops",
+    "title": "Бараньи котлеты на косточке",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "6 бараньих котлет на кости около 600 г",
+      "20 г топлёного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Обсушите и посолите мясо.",
+      "Разогрейте масло, обжарьте котлеты по 2–3 минуты с обеих сторон.",
+      "Уменьшите нагрев, доведите до 63 °C в самом толстом месте.",
+      "Оставьте на тёплой тарелке минимум на 3 минуты."
+    ],
+    "tip": "Сначала вытопите жирную кромку, поставив котлеты на ребро.",
+    "visual": "six lamb rib chops",
+    "category": "Свинина и баранина",
+    "description": "Бараньи котлеты на косточке — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 8
+  },
+  {
+    "slug": "lamb-shank",
+    "title": "Бараньи голяшки в собственном соку",
+    "minutes": 200,
+    "servings": 2,
+    "ingredients": [
+      "2 бараньи голяшки около 900 г",
+      "500 мл мясного бульона без овощей",
+      "Соль"
+    ],
+    "steps": [
+      "Посолите голяшки и обжарьте в жаровне.",
+      "Влейте бульон до половины высоты, закройте крышкой.",
+      "Томите при 160 °C 2,5–3 часа до мягкости, один раз перевернув.",
+      "Подавайте с уваренным соком; мясо должно свободно отходить от кости."
+    ],
+    "tip": "Добавляйте горячую воду, если жидкость уходит раньше времени.",
+    "visual": "braised lamb shanks in dark jus",
+    "category": "Свинина и баранина",
+    "description": "Бараньи голяшки в собственном соку — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 9
+  },
+  {
+    "slug": "lamb-breast",
+    "title": "Рулет из бараньей грудинки",
+    "minutes": 190,
+    "servings": 2,
+    "ingredients": [
+      "800 г бараньей грудинки без кости",
+      "150 мл воды",
+      "Соль"
+    ],
+    "steps": [
+      "Посолите грудинку с обеих сторон, сверните плотным рулетом и перевяжите кулинарной нитью.",
+      "Положите в форму, добавьте воду и накройте.",
+      "Запекайте при 160 °C 2,5 часа, затем откройте и подрумяньте 10 минут при 220 °C.",
+      "Проверьте не менее 63 °C, оставьте минимум на 3 минуты и удалите нить."
+    ],
+    "tip": "Разрезайте поперёк рулета, чтобы виден был рисунок мяса.",
+    "visual": "sliced rolled lamb breast",
+    "category": "Свинина и баранина",
+    "description": "Рулет из бараньей грудинки — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 10
+  },
+  {
+    "slug": "lamb-kofta",
+    "title": "Бараньи кебабы без добавок",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      "500 г бараньего фарша",
+      "50 г мелко нарезанного курдючного жира",
+      "Соль"
+    ],
+    "steps": [
+      "Смешайте холодный фарш с курдюком и солью, вымесите до липкости.",
+      "Разделите на шесть частей и сформуйте продолговатые кебабы.",
+      "Жарьте на рифлёной сковороде на среднем огне 12–15 минут, поворачивая.",
+      "Проверьте температуру в середине: 71 °C."
+    ],
+    "tip": "Охладите фарш 10 минут, если он начинает распадаться.",
+    "visual": "six plain lamb kofta kebabs",
+    "category": "Свинина и баранина",
+    "description": "Бараньи кебабы без добавок — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 11
+  },
+  {
+    "slug": "lamb-shoulder",
+    "title": "Лопатка ягнёнка с хрустящим краем",
+    "minutes": 250,
+    "servings": 2,
+    "ingredients": [
+      "1 кг лопатки ягнёнка",
+      "200 мл воды",
+      "Соль"
+    ],
+    "steps": [
+      "Посолите лопатку и уложите жирной стороной вверх.",
+      "Добавьте воду и плотно накройте форму.",
+      "Запекайте при 150 °C 3,5–4 часа до мягкости.",
+      "Снимите крышку на последние 15 минут, увеличьте нагрев до 210 °C."
+    ],
+    "tip": "Сок из формы процедите и подайте отдельно.",
+    "visual": "slow roasted lamb shoulder",
+    "category": "Свинина и баранина",
+    "description": "Лопатка ягнёнка с хрустящим краем — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 12
+  },
+  {
+    "slug": "veal-cutlets",
+    "title": "Телячьи котлеты со сливками",
+    "minutes": 35,
+    "servings": 2,
+    "ingredients": [
+      "500 г телячьего фарша",
+      "50 мл сливок 33%",
+      "20 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Вымесите фарш со сливками и солью.",
+      "Сформуйте шесть небольших котлет одинаковой толщины.",
+      "Обжарьте на масле по 3 минуты с каждой стороны.",
+      "Добавьте 2 ложки воды, накройте и доведите до 71 °C в центре."
+    ],
+    "tip": "Не утрамбовывайте котлеты слишком плотно.",
+    "visual": "veal patties with creamy pan juices",
+    "category": "Свинина и баранина",
+    "description": "Телячьи котлеты со сливками — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 13
+  },
+  {
+    "slug": "lamb-liver",
+    "title": "Баранья печень в сливочном масле",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "400 г бараньей печени",
+      "30 г сливочного масла",
+      "50 мл воды",
+      "Соль"
+    ],
+    "steps": [
+      "Удалите плёнки и протоки, нарежьте печень ломтиками толщиной 1 см.",
+      "Разогрейте масло, обжарьте по 2 минуты с каждой стороны.",
+      "Посолите, добавьте воду, накройте и доведите до 71 °C.",
+      "Снимите с огня и сразу подавайте с соком."
+    ],
+    "tip": "Не ориентируйтесь только на цвет: используйте термометр.",
+    "visual": "sliced lamb liver in butter",
+    "category": "Свинина и баранина",
+    "description": "Баранья печень в сливочном масле — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-2.webp",
+    "image_cell": 14
+  },
+  {
+    "slug": "chicken-thighs",
+    "title": "Куриные бёдра с хрустящей кожей",
+    "minutes": 50,
+    "servings": 2,
+    "ingredients": [
+      "4 куриных бедра с кожей около 700 г",
+      "20 г топлёного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Обсушите кожу бумажным полотенцем, посолите.",
+      "Уложите в форму кожей вверх и смажьте маслом.",
+      "Запекайте при 210 °C 35–45 минут до 74 °C в самой толстой части.",
+      "Дайте постоять 5 минут, не накрывая кожу."
+    ],
+    "tip": "Промокните кожу особенно тщательно: влага мешает корочке.",
+    "visual": "four crispy skin chicken thighs",
+    "category": "Птица",
+    "description": "Куриные бёдра с хрустящей кожей — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 0
+  },
+  {
+    "slug": "chicken-drumsticks",
+    "title": "Голени в сливочном соке",
+    "minutes": 55,
+    "servings": 2,
+    "ingredients": [
+      "6 куриных голеней около 800 г",
+      "40 г сливочного масла",
+      "80 мл воды",
+      "Соль"
+    ],
+    "steps": [
+      "Посолите голени и уложите в форму одним слоем.",
+      "Добавьте масло кусочками и воду.",
+      "Готовьте при 200 °C 40–45 минут, дважды полив соком.",
+      "Проверьте 74 °C у кости, не касаясь её щупом."
+    ],
+    "tip": "Оставляйте небольшие промежутки между голенями.",
+    "visual": "roasted chicken drumsticks with butter",
+    "category": "Птица",
+    "description": "Голени в сливочном соке — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 1
+  },
+  {
+    "slug": "chicken-breast-cream",
+    "title": "Куриная грудка в сливках",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      "2 филе куриной грудки около 500 г",
+      "150 мл сливок 33%",
+      "20 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Разрежьте филе вдоль, чтобы получить четыре одинаковых пласта.",
+      "Посолите и обжарьте на масле по 2 минуты с каждой стороны.",
+      "Влейте сливки, накройте и готовьте на слабом огне 8–12 минут.",
+      "Проверьте температуру 74 °C в центре филе."
+    ],
+    "tip": "Не кипятите сливки слишком сильно.",
+    "visual": "chicken breast in cream sauce",
+    "category": "Птица",
+    "description": "Куриная грудка в сливках — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 2
+  },
+  {
+    "slug": "chicken-cheese-rolls",
+    "title": "Куриные рулетики с сыром",
+    "minutes": 45,
+    "servings": 2,
+    "ingredients": [
+      "500 г филе куриной грудки",
+      "100 г твёрдого сыра",
+      "20 г топлёного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Разрежьте филе на четыре пласта, слегка отбейте и посолите.",
+      "Положите сыр брусочками, сверните и закрепите шпажками.",
+      "Смажьте маслом и запекайте при 190 °C около 25–30 минут.",
+      "Проверьте 74 °C в центре и выньте шпажки перед подачей."
+    ],
+    "tip": "Не кладите слишком много сыра, чтобы рулеты закрылись.",
+    "visual": "chicken rolls with cheese center",
+    "category": "Птица",
+    "description": "Куриные рулетики с сыром — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 3
+  },
+  {
+    "slug": "chicken-bacon-bites",
+    "title": "Куриные кусочки в беконе",
+    "minutes": 40,
+    "servings": 2,
+    "ingredients": [
+      "400 г филе куриного бедра",
+      "150 г бекона без сахара",
+      "Соль по вкусу"
+    ],
+    "steps": [
+      "Разрежьте филе на восемь кусков одинакового размера.",
+      "Оберните каждый полоской бекона, уложите швом вниз.",
+      "Запекайте при 200 °C 25–30 минут до 74 °C в центре курицы.",
+      "Дайте постоять 3 минуты и подавайте горячими."
+    ],
+    "tip": "Сначала проверьте солёность бекона: дополнительная соль может не понадобиться.",
+    "visual": "bacon wrapped chicken bites",
+    "category": "Птица",
+    "description": "Куриные кусочки в беконе — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 4
+  },
+  {
+    "slug": "chicken-meatballs-broth",
+    "title": "Куриные фрикадельки в бульоне",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      "450 г куриного фарша",
+      "1 яйцо",
+      "700 мл куриного бульона без овощей",
+      "Соль"
+    ],
+    "steps": [
+      "Смешайте фарш с яйцом и солью, охладите 5 минут.",
+      "Влажными руками скатайте 12 фрикаделек.",
+      "Опустите в слабо кипящий бульон и варите 12–15 минут.",
+      "Проверьте 74 °C в середине самой крупной фрикадельки."
+    ],
+    "tip": "Не кипятите бульон бурно, чтобы фрикадельки остались целыми.",
+    "visual": "chicken meatballs in clear broth",
+    "category": "Птица",
+    "description": "Куриные фрикадельки в бульоне — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 5
+  },
+  {
+    "slug": "chicken-hearts",
+    "title": "Тушёные куриные сердечки",
+    "minutes": 70,
+    "servings": 2,
+    "ingredients": [
+      "500 г куриных сердечек",
+      "150 мл воды",
+      "25 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Удалите сосуды и сгустки, разрежьте сердечки пополам.",
+      "Обжарьте на масле 5 минут.",
+      "Влейте воду, посолите и тушите под крышкой 40–50 минут до мягкости и не менее 74 °C.",
+      "Снимите крышку и выпарите лишнюю жидкость."
+    ],
+    "tip": "Подливайте понемногу горячей воды при необходимости.",
+    "visual": "braised chicken hearts in small skillet",
+    "category": "Птица",
+    "description": "Тушёные куриные сердечки — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 6
+  },
+  {
+    "slug": "chicken-gizzards",
+    "title": "Мягкие куриные желудочки",
+    "minutes": 120,
+    "servings": 2,
+    "ingredients": [
+      "600 г очищенных куриных желудочков",
+      "Вода для варки",
+      "30 г топлёного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Проверьте, что внутренние жёлтые плёнки полностью удалены.",
+      "Залейте водой и варите на слабом огне 80–100 минут до мягкости.",
+      "Слейте воду, разрежьте желудочки на небольшие куски.",
+      "Быстро подрумяньте на масле и посолите; птица должна прогреться минимум до 74 °C."
+    ],
+    "tip": "Мягкость зависит от возраста птицы, поэтому пробуйте вилкой.",
+    "visual": "browned tender chicken gizzards",
+    "category": "Птица",
+    "description": "Мягкие куриные желудочки — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 7
+  },
+  {
+    "slug": "chicken-souffle",
+    "title": "Нежное куриное суфле",
+    "minutes": 55,
+    "servings": 2,
+    "ingredients": [
+      "400 г куриного филе",
+      "2 яйца",
+      "100 мл сливок 33%",
+      "15 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Измельчите сырое филе со сливками, яйцами и солью в однородную массу.",
+      "Смажьте две жаропрочные формы маслом и заполните на две трети.",
+      "Поставьте в глубокий противень с горячей водой до середины форм.",
+      "Запекайте при 170 °C 30–40 минут до 74 °C в центре."
+    ],
+    "tip": "Не открывайте духовку первые 20 минут.",
+    "visual": "two golden chicken souffle ramekins",
+    "category": "Птица",
+    "description": "Нежное куриное суфле — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 8
+  },
+  {
+    "slug": "turkey-patties",
+    "title": "Котлеты из индейки с маслом",
+    "minutes": 35,
+    "servings": 2,
+    "ingredients": [
+      "500 г фарша индейки",
+      "40 г холодного сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Натрите очень холодное масло на крупной тёрке.",
+      "Быстро смешайте с фаршем и солью, сформуйте шесть котлет.",
+      "Обжарьте с обеих сторон на антипригарной сковороде.",
+      "Добавьте 3 ложки воды, накройте и готовьте до 74 °C в центре."
+    ],
+    "tip": "Бедро индейки даёт более сочную текстуру, чем грудка.",
+    "visual": "turkey patties with golden crust",
+    "category": "Птица",
+    "description": "Котлеты из индейки с маслом — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 9
+  },
+  {
+    "slug": "turkey-thigh",
+    "title": "Бедро индейки в рукаве",
+    "minutes": 120,
+    "servings": 2,
+    "ingredients": [
+      "800 г бедра индейки без кости",
+      "25 г топлёного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Обсушите мясо, посолите и смажьте маслом.",
+      "Положите в рукав для запекания, завяжите по инструкции производителя.",
+      "Запекайте при 180 °C 80–100 минут до 74 °C в центре.",
+      "Осторожно разрежьте рукав, подрумяньте 10 минут и нарежьте."
+    ],
+    "tip": "Остерегайтесь горячего пара при раскрытии рукава.",
+    "visual": "sliced roasted turkey thigh",
+    "category": "Птица",
+    "description": "Бедро индейки в рукаве — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 10
+  },
+  {
+    "slug": "duck-legs",
+    "title": "Утиные ножки медленного томления",
+    "minutes": 190,
+    "servings": 2,
+    "ingredients": [
+      "2 утиные ножки около 700 г",
+      "120 г утиного жира",
+      "Соль"
+    ],
+    "steps": [
+      "Посолите ножки, уложите в тесную форму кожей вверх.",
+      "Добавьте утиный жир и накройте.",
+      "Томите при 150 °C около 2,5 часов до мягкости и не менее 74 °C внутри.",
+      "Снимите крышку и подрумяньте кожу при 220 °C 10–15 минут."
+    ],
+    "tip": "Вытопленный жир можно остудить и хранить в холодильнике.",
+    "visual": "two slow roasted duck legs",
+    "category": "Птица",
+    "description": "Утиные ножки медленного томления — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 11
+  },
+  {
+    "slug": "duck-breast",
+    "title": "Утиная грудка с хрустящей кожей",
+    "minutes": 35,
+    "servings": 2,
+    "ingredients": [
+      "2 утиные грудки около 600 г",
+      "Соль"
+    ],
+    "steps": [
+      "Надрежьте кожу ромбами, не прорезая мясо, и посолите.",
+      "Уложите кожей вниз на холодную сухую сковороду, включите средний огонь.",
+      "Вытапливайте жир 8–10 минут, переверните и обжарьте ещё 2 минуты.",
+      "Перенесите в духовку при 180 °C до 74 °C в центре и дайте отдохнуть 5 минут."
+    ],
+    "tip": "Периодически сливайте избыток жира со сковороды.",
+    "visual": "sliced fully cooked duck breast crisp skin",
+    "category": "Птица",
+    "description": "Утиная грудка с хрустящей кожей — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 12
+  },
+  {
+    "slug": "quail-butter",
+    "title": "Перепёлки со сливочным маслом",
+    "minutes": 45,
+    "servings": 2,
+    "ingredients": [
+      "4 очищенные перепёлки",
+      "50 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Обсушите перепёлок снаружи и внутри, посолите.",
+      "Уложите грудкой вверх в форму, распределите масло.",
+      "Запекайте при 200 °C 25–35 минут, один раз полив соком.",
+      "Проверьте не менее 74 °C в самой толстой части и дайте отдохнуть 5 минут."
+    ],
+    "tip": "Не касайтесь кости термометром.",
+    "visual": "four butter roasted quails",
+    "category": "Птица",
+    "description": "Перепёлки со сливочным маслом — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 13
+  },
+  {
+    "slug": "chicken-egg-cups",
+    "title": "Куриные корзинки с яйцом",
+    "minutes": 40,
+    "servings": 2,
+    "ingredients": [
+      "400 г куриного фарша",
+      "4 яйца",
+      "20 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Посолите фарш и распределите по четырём смазанным формочкам, сформировав бортики.",
+      "Запекайте при 190 °C 12 минут.",
+      "Разбейте по яйцу в каждую корзинку и верните в духовку на 10–15 минут.",
+      "Курица должна достичь 74 °C, белки и желтки полностью схватиться."
+    ],
+    "tip": "Поставьте формы на общий противень для удобства.",
+    "visual": "chicken mince cups with baked eggs",
+    "category": "Птица",
+    "description": "Куриные корзинки с яйцом — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-3.webp",
+    "image_cell": 14
+  },
+  {
+    "slug": "salmon-butter",
+    "title": "Лосось под сливочным маслом",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "2 филе лосося по 200 г",
+      "30 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Обсушите филе и удалите кости пинцетом.",
+      "Посолите, уложите кожей вниз в форму, добавьте масло кусочками.",
+      "Запекайте при 190 °C 12–18 минут до 63 °C в самой толстой части.",
+      "Полейте растопленным маслом и подавайте."
+    ],
+    "tip": "Не снимайте кожу до готовности: она помогает удержать форму.",
+    "visual": "two baked salmon fillets with butter",
+    "category": "Рыба и морепродукты",
+    "description": "Лосось под сливочным маслом — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 0
+  },
+  {
+    "slug": "trout-parcels",
+    "title": "Форель в пергаменте",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      "2 филе форели по 200 г",
+      "30 г сливочного масла",
+      "2 столовые ложки воды",
+      "Соль"
+    ],
+    "steps": [
+      "Положите каждое филе на отдельный лист пергамента, посолите.",
+      "Добавьте по ложке воды и кусочку масла.",
+      "Плотно сверните конверты и запекайте при 190 °C 15–20 минут.",
+      "Осторожно откройте и проверьте 63 °C в рыбе."
+    ],
+    "tip": "Конверт должен удерживать пар, но не сжимать филе.",
+    "visual": "trout fillet in opened parchment",
+    "category": "Рыба и морепродукты",
+    "description": "Форель в пергаменте — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 1
+  },
+  {
+    "slug": "cod-cream",
+    "title": "Треска в сливках",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      "450 г филе трески",
+      "150 мл сливок 33%",
+      "20 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Разрежьте треску на четыре куска, удалите кости.",
+      "Смажьте форму маслом, уложите рыбу и посолите.",
+      "Залейте сливками и запекайте при 180 °C 20–25 минут до 63 °C.",
+      "Подавайте с соусом из формы."
+    ],
+    "tip": "Замороженное филе заранее разморозьте в холодильнике и обсушите.",
+    "visual": "cod fillet in cream sauce",
+    "category": "Рыба и морепродукты",
+    "description": "Треска в сливках — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 2
+  },
+  {
+    "slug": "mackerel-oven",
+    "title": "Скумбрия в духовке",
+    "minutes": 40,
+    "servings": 2,
+    "ingredients": [
+      "2 потрошёные скумбрии около 700 г",
+      "20 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Удалите жабры, проверьте брюшко и обсушите рыбу.",
+      "Посолите внутри и снаружи, вложите по кусочку масла.",
+      "Уложите в форму и запекайте при 200 °C 25–30 минут.",
+      "Проверьте 63 °C в толстой части у хребта."
+    ],
+    "tip": "Подавайте сразу, осторожно отделяя филе от костей.",
+    "visual": "two whole roasted mackerel",
+    "category": "Рыба и морепродукты",
+    "description": "Скумбрия в духовке — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 3
+  },
+  {
+    "slug": "sea-bass",
+    "title": "Морской окунь с маслом",
+    "minutes": 35,
+    "servings": 2,
+    "ingredients": [
+      "2 очищенных морских окуня около 700 г",
+      "30 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Удалите чешую и внутренности, обсушите тушки.",
+      "Посолите, сделайте неглубокие надрезы кожи и положите масло внутрь.",
+      "Запекайте при 200 °C 20–30 минут.",
+      "Проверьте не менее 63 °C у хребта и подавайте без крупных костей."
+    ],
+    "tip": "Работайте осторожно: плавники окуня острые.",
+    "visual": "whole baked sea bass on platter",
+    "category": "Рыба и морепродукты",
+    "description": "Морской окунь с маслом — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 4
+  },
+  {
+    "slug": "halibut-steaks",
+    "title": "Стейки палтуса на сковороде",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "2 стейка палтуса по 220 г",
+      "25 г топлёного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Обсушите стейки и слегка посолите.",
+      "Разогрейте масло, обжарьте рыбу по 3–4 минуты с каждой стороны.",
+      "Уменьшите огонь и доведите центр до 63 °C.",
+      "Переложите широкой лопаткой, полейте маслом."
+    ],
+    "tip": "Не двигайте стейки до образования корочки.",
+    "visual": "two seared halibut steaks",
+    "category": "Рыба и морепродукты",
+    "description": "Стейки палтуса на сковороде — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 5
+  },
+  {
+    "slug": "shrimp-butter",
+    "title": "Креветки в сливочном масле",
+    "minutes": 20,
+    "servings": 2,
+    "ingredients": [
+      "500 г очищенных сырых креветок",
+      "40 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Удалите кишечную вену, обсушите креветки.",
+      "Разогрейте половину масла и разложите креветки одним слоем.",
+      "Готовьте по 2–3 минуты с каждой стороны, пока мякоть не станет непрозрачной и плотной.",
+      "Посолите, добавьте оставшееся масло и сразу снимите с огня."
+    ],
+    "tip": "Если креветки не помещаются одним слоем, жарьте порциями.",
+    "visual": "butter sauteed peeled shrimp",
+    "category": "Рыба и морепродукты",
+    "description": "Креветки в сливочном масле — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 6
+  },
+  {
+    "slug": "scallops",
+    "title": "Морские гребешки с румяной корочкой",
+    "minutes": 20,
+    "servings": 2,
+    "ingredients": [
+      "400 г морских гребешков",
+      "25 г топлёного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Разморозьте гребешки в холодильнике и очень хорошо обсушите.",
+      "Разогрейте масло, выложите гребешки с промежутками.",
+      "Жарьте по 2–3 минуты с каждой стороны до непрозрачной плотной середины.",
+      "Слегка посолите и сразу подавайте."
+    ],
+    "tip": "Поверхность должна быть сухой, иначе корочка не образуется.",
+    "visual": "golden seared sea scallops",
+    "category": "Рыба и морепродукты",
+    "description": "Морские гребешки с румяной корочкой — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 7
+  },
+  {
+    "slug": "mussels-cream",
+    "title": "Мидии в сливочном соусе",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "800 г живых мидий в раковинах",
+      "120 мл сливок 33%",
+      "50 мл воды",
+      "20 г сливочного масла"
+    ],
+    "steps": [
+      "Очистите мидии; выбросьте повреждённые и те, которые не закрываются от постукивания.",
+      "В широкой кастрюле нагрейте воду со сливками и маслом.",
+      "Добавьте мидии, накройте и готовьте 5–7 минут, встряхивая кастрюлю.",
+      "Выбросьте все нераскрывшиеся раковины, остальные подавайте с соусом."
+    ],
+    "tip": "Используйте только свежие мидии с соблюдением холодовой цепи.",
+    "visual": "mussels in shells in cream sauce",
+    "category": "Рыба и морепродукты",
+    "description": "Мидии в сливочном соусе — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 8
+  },
+  {
+    "slug": "squid-butter",
+    "title": "Кальмар в сливочном масле",
+    "minutes": 20,
+    "servings": 2,
+    "ingredients": [
+      "400 г очищенного кальмара",
+      "30 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Удалите остатки плёнок и внутреннюю пластину, нарежьте тушки кольцами.",
+      "Тщательно обсушите и нагрейте масло на сковороде.",
+      "Обжаривайте кольца небольшими порциями 2–3 минуты до непрозрачной мякоти.",
+      "Слегка посолите и сразу подавайте."
+    ],
+    "tip": "Долгая жарка делает кальмара жёстким.",
+    "visual": "sauteed squid rings in butter",
+    "category": "Рыба и морепродукты",
+    "description": "Кальмар в сливочном масле — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 9
+  },
+  {
+    "slug": "salmon-patties",
+    "title": "Котлеты из лосося без муки",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      "400 г свежего филе лосося",
+      "1 яйцо",
+      "20 г топлёного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Удалите кожу и кости, мелко порубите филе ножом.",
+      "Смешайте с яйцом и солью, сформуйте шесть небольших котлет.",
+      "Жарьте на среднем огне по 4–5 минут с каждой стороны.",
+      "Доведите центр до 71 °C и подавайте горячими."
+    ],
+    "tip": "Нарубленная рыба даёт более выраженную текстуру, чем блендер.",
+    "visual": "salmon fish cakes without breading",
+    "category": "Рыба и морепродукты",
+    "description": "Котлеты из лосося без муки — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/salmon-patties-20261203.webp"
+  },
+  {
+    "slug": "tuna-egg-bake",
+    "title": "Запеканка из тунца с яйцом",
+    "minutes": 40,
+    "servings": 2,
+    "ingredients": [
+      "250 г тунца в собственном соку без добавок",
+      "4 яйца",
+      "70 г твёрдого сыра",
+      "50 мл сливок",
+      "10 г масла"
+    ],
+    "steps": [
+      "Слейте жидкость с тунца и разделите рыбу вилкой.",
+      "Взболтайте яйца со сливками, добавьте тунца и половину сыра.",
+      "Перелейте в смазанную форму и посыпьте оставшимся сыром.",
+      "Запекайте при 180 °C 25–30 минут до 74 °C в центре."
+    ],
+    "tip": "Соль добавляйте после проверки солёности консервов.",
+    "visual": "tuna egg and cheese casserole",
+    "category": "Рыба и морепродукты",
+    "description": "Запеканка из тунца с яйцом — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 11
+  },
+  {
+    "slug": "sardine-omelette",
+    "title": "Сардины в открытом омлете",
+    "minutes": 20,
+    "servings": 2,
+    "ingredients": [
+      "4 яйца",
+      "160 г сардин в собственном соку",
+      "20 г сливочного масла",
+      "Соль по вкусу"
+    ],
+    "steps": [
+      "Слейте жидкость с сардин, яйца слегка взболтайте.",
+      "Растопите масло на небольшой сковороде, вылейте яйца.",
+      "Разложите сардины, накройте и готовьте на слабом огне 7–10 минут.",
+      "Доведите яичную основу до 71 °C, чтобы она полностью схватилась."
+    ],
+    "tip": "Мягкие кости консервированных сардин можно оставить.",
+    "visual": "open omelette topped with sardines",
+    "category": "Рыба и морепродукты",
+    "description": "Сардины в открытом омлете — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 12
+  },
+  {
+    "slug": "fish-broth-soup",
+    "title": "Рыбный суп без овощей",
+    "minutes": 55,
+    "servings": 2,
+    "ingredients": [
+      "500 г рыбных хребтов и голов без жабр",
+      "300 г филе белой рыбы",
+      "1 л воды",
+      "20 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Залейте кости и головы водой, доведите до кипения, снимите пену.",
+      "Варите на слабом огне 25 минут, затем тщательно процедите через мелкое сито.",
+      "Добавьте в чистый бульон кусочки филе и варите 7–10 минут до 63 °C.",
+      "Посолите и добавьте сливочное масло."
+    ],
+    "tip": "Убедитесь, что в суп не попали мелкие кости.",
+    "visual": "clear fish soup with white fish pieces",
+    "category": "Рыба и морепродукты",
+    "description": "Рыбный суп без овощей — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 13
+  },
+  {
+    "slug": "salmon-egg-roll",
+    "title": "Яичный рулет с запечённым лососем",
+    "minutes": 40,
+    "servings": 2,
+    "ingredients": [
+      "4 яйца",
+      "150 г филе лосося",
+      "40 г сливочного сыра",
+      "10 г масла",
+      "Соль"
+    ],
+    "steps": [
+      "Запеките лосося при 190 °C до 63 °C и разберите без костей.",
+      "Взболтайте яйца с солью, вылейте тонким слоем на смазанный пергамент.",
+      "Запекайте при 180 °C 8–12 минут до полного схватывания яйца.",
+      "Смажьте основу сыром, разложите горячую рыбу и сверните рулетом."
+    ],
+    "tip": "Сворачивайте основу ещё тёплой, пока она гибкая.",
+    "visual": "sliced egg roulade with cooked salmon",
+    "category": "Рыба и морепродукты",
+    "description": "Яичный рулет с запечённым лососем — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-4.webp",
+    "image_cell": 14
+  },
+  {
+    "slug": "baked-eggs-cream",
+    "title": "Яйца в сливках в кокотницах",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "4 яйца",
+      "80 мл сливок 33%",
+      "20 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Смажьте две небольшие жаропрочные формы маслом.",
+      "Влейте сливки, разбейте по два яйца и посолите.",
+      "Поставьте формы в противень с горячей водой до середины их высоты.",
+      "Запекайте при 180 °C 15–20 минут до плотных белков и желтков."
+    ],
+    "tip": "Горячая вода помогает яйцам прогреваться равномерно.",
+    "visual": "baked eggs in cream in two ramekins",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Яйца в сливках в кокотницах — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 0
+  },
+  {
+    "slug": "egg-custard",
+    "title": "Несладкий яичный крем",
+    "minutes": 45,
+    "servings": 2,
+    "ingredients": [
+      "3 яйца",
+      "200 мл сливок 20%",
+      "100 мл воды",
+      "Соль"
+    ],
+    "steps": [
+      "Взболтайте яйца со сливками, водой и щепоткой соли, не создавая пену.",
+      "Процедите в две жаропрочные формы.",
+      "Поставьте на водяную баню и запекайте при 160 °C 25–35 минут.",
+      "Доведите середину до 71 °C и дайте постоять 5 минут."
+    ],
+    "tip": "Не используйте бурлящую водяную баню: крем станет пористым.",
+    "visual": "savory silky egg custard in ramekins",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Несладкий яичный крем — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 1
+  },
+  {
+    "slug": "scrambled-eggs",
+    "title": "Сливочная яичница-болтунья",
+    "minutes": 15,
+    "servings": 2,
+    "ingredients": [
+      "4 яйца",
+      "30 г сливочного масла",
+      "40 мл сливок 33%",
+      "Соль"
+    ],
+    "steps": [
+      "Взболтайте яйца со сливками и солью.",
+      "Растопите масло на слабом огне и влейте яйца.",
+      "Медленно перемешивайте лопаткой, собирая мягкие складки.",
+      "Готовьте до полного схватывания без жидких участков, около 71 °C."
+    ],
+    "tip": "Снимите сковороду с огня сразу после готовности.",
+    "visual": "creamy fully cooked scrambled eggs",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Сливочная яичница-болтунья — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 2
+  },
+  {
+    "slug": "bacon-egg-cups",
+    "title": "Яйца в корзинках из бекона",
+    "minutes": 30,
+    "servings": 2,
+    "ingredients": [
+      "4 яйца",
+      "100 г бекона без сахара",
+      "10 г сливочного масла"
+    ],
+    "steps": [
+      "Смажьте четыре ячейки для маффинов маслом и выстелите беконом.",
+      "Запекайте при 190 °C 7 минут.",
+      "Вбейте в каждую ячейку по яйцу.",
+      "Верните на 12–15 минут до схватывания белков и желтков и полной готовности бекона."
+    ],
+    "tip": "Если бекон очень солёный, дополнительная соль не нужна.",
+    "visual": "four bacon cups with baked eggs",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Яйца в корзинках из бекона — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 3
+  },
+  {
+    "slug": "cheese-crisps",
+    "title": "Сырные кружевные чипсы",
+    "minutes": 20,
+    "servings": 2,
+    "ingredients": [
+      "120 г твёрдого выдержанного сыра"
+    ],
+    "steps": [
+      "Натрите сыр на мелкой тёрке.",
+      "Разложите 12 небольших горок на пергаменте с промежутками.",
+      "Запекайте при 180 °C 6–9 минут до золотистых краёв.",
+      "Остудите 5 минут на противне и аккуратно снимите."
+    ],
+    "tip": "Не делайте слишком большие горки: середина останется мягкой.",
+    "visual": "golden lacy cheese crisps",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Сырные кружевные чипсы — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 4
+  },
+  {
+    "slug": "halloumi",
+    "title": "Жареный халуми",
+    "minutes": 15,
+    "servings": 2,
+    "ingredients": [
+      "250 г сыра халуми без добавок",
+      "10 г топлёного масла"
+    ],
+    "steps": [
+      "Обсушите сыр, нарежьте ломтиками толщиной 1 см.",
+      "Разогрейте масло на антипригарной сковороде.",
+      "Обжарьте сыр по 2–3 минуты с каждой стороны до золотистой корочки.",
+      "Подавайте сразу, пока сыр тёплый и упругий."
+    ],
+    "tip": "Проверьте состав: в сыре не должно быть мяты, если нужен вариант без растений.",
+    "visual": "golden pan fried halloumi slices",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Жареный халуми — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 5
+  },
+  {
+    "slug": "egg-cheese-souffle",
+    "title": "Сырное суфле без муки",
+    "minutes": 35,
+    "servings": 2,
+    "ingredients": [
+      "3 яйца",
+      "80 г твёрдого сыра",
+      "60 г сливочного сыра",
+      "15 г сливочного масла"
+    ],
+    "steps": [
+      "Разделите яйца; желтки смешайте с обоими сырами.",
+      "Белки взбейте до мягких пиков и аккуратно вмешайте лопаткой.",
+      "Разложите в две смазанные формы, заполнив на две трети.",
+      "Запекайте при 180 °C 20–25 минут до 71 °C в центре."
+    ],
+    "tip": "Подавайте сразу: суфле постепенно оседает.",
+    "visual": "two golden cheese souffles",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Сырное суфле без муки — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 6
+  },
+  {
+    "slug": "cottage-cheese-bake",
+    "title": "Творожная запеканка без муки",
+    "minutes": 50,
+    "servings": 2,
+    "ingredients": [
+      "350 г творога 9%",
+      "2 яйца",
+      "60 г сметаны без добавок",
+      "15 г сливочного масла",
+      "Щепотка соли"
+    ],
+    "steps": [
+      "Разотрите творог с яйцами, сметаной и солью.",
+      "Смажьте небольшую форму маслом и разровняйте массу.",
+      "Запекайте при 180 °C 30–40 минут до 71 °C в середине.",
+      "Дайте постоять 10 минут и нарежьте."
+    ],
+    "tip": "Выбирайте творог без сахара и крахмала.",
+    "visual": "plain savory cottage cheese casserole",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Творожная запеканка без муки — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 7
+  },
+  {
+    "slug": "cheese-flatbread",
+    "title": "Яично-сырная лепёшка",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "2 яйца",
+      "120 г моцареллы",
+      "30 г пармезана"
+    ],
+    "steps": [
+      "Натрите оба сыра, смешайте с яйцами.",
+      "Выложите на пергамент кругом толщиной около 7 мм.",
+      "Запекайте при 190 °C 15–18 минут до золотистого цвета и полностью схватившейся середины.",
+      "Остудите 3 минуты и нарежьте клиньями."
+    ],
+    "tip": "Используйте плотную моцареллу для пиццы без крахмала.",
+    "visual": "round egg cheese flatbread cut in wedges",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Яично-сырная лепёшка — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 8
+  },
+  {
+    "slug": "beef-bone-broth",
+    "title": "Костный говяжий бульон",
+    "minutes": 390,
+    "servings": 2,
+    "ingredients": [
+      "1 кг говяжьих костей с мясом",
+      "2,5 л воды",
+      "Соль"
+    ],
+    "steps": [
+      "Запеките кости при 220 °C 25 минут и переложите в кастрюлю.",
+      "Залейте водой, доведите до кипения и снимите пену.",
+      "Варите при едва заметном кипении 5–6 часов, подливая воду при необходимости.",
+      "Процедите и посолите; остатки быстро охладите в небольших ёмкостях и уберите в холодильник."
+    ],
+    "tip": "Жир снимайте после охлаждения: он соберётся плотным слоем.",
+    "visual": "clear beef bone broth in ceramic bowl",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Костный говяжий бульон — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 9
+  },
+  {
+    "slug": "chicken-broth",
+    "title": "Насыщенный куриный бульон",
+    "minutes": 150,
+    "servings": 2,
+    "ingredients": [
+      "1 кг куриных каркасов и крыльев",
+      "2 л воды",
+      "Соль"
+    ],
+    "steps": [
+      "Положите птицу в кастрюлю, залейте холодной водой.",
+      "Доведите до кипения, снимите пену.",
+      "Варите на очень слабом огне 2 часа; мясо должно достичь 74 °C.",
+      "Процедите через сито, посолите, мясо отделите от костей и верните в порции."
+    ],
+    "tip": "Готовый бульон охладите и уберите в холодильник в течение 2 часов.",
+    "visual": "golden chicken broth with chicken meat",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Насыщенный куриный бульон — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 10
+  },
+  {
+    "slug": "beef-aspic",
+    "title": "Говяжий холодец без овощей",
+    "minutes": 440,
+    "servings": 2,
+    "ingredients": [
+      "1 кг говяжьей голяшки с суставной частью",
+      "1,8 л воды",
+      "Соль"
+    ],
+    "steps": [
+      "Залейте мясо водой, доведите до кипения и снимите пену.",
+      "Варите при слабом кипении 5–6 часов, пока мясо не станет легко отходить от костей.",
+      "Разберите мясо, процедите бульон и посолите; разложите в неглубокие формы.",
+      "Быстро охладите и уберите в холодильник минимум на 4 часа до застывания."
+    ],
+    "tip": "Время указано для работы и варки; отдельно заложите 4 часа на охлаждение.",
+    "visual": "beef aspic sliced on white plate",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Говяжий холодец без овощей — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 11
+  },
+  {
+    "slug": "pork-rillettes",
+    "title": "Свиной рийет из лопатки",
+    "minutes": 230,
+    "servings": 2,
+    "ingredients": [
+      "700 г свиной лопатки",
+      "100 г свиного жира",
+      "150 мл воды",
+      "Соль"
+    ],
+    "steps": [
+      "Нарежьте лопатку кусками по 3 см, положите с жиром и водой в жаровню.",
+      "Посолите, накройте и томите при 150 °C около 3 часов до мягкости.",
+      "Разберите мясо вилками, вмешивая часть вытопленного жира.",
+      "Подавайте тёплым; остатки быстро охладите и храните в холодильнике."
+    ],
+    "tip": "Не запечатывайте тёплое мясо в банках для хранения при комнатной температуре.",
+    "visual": "rustic pork rillettes in small jar",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Свиной рийет из лопатки — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 12
+  },
+  {
+    "slug": "beef-egg-broth-custard",
+    "title": "Паровой омлет на мясном бульоне",
+    "minutes": 35,
+    "servings": 2,
+    "ingredients": [
+      "3 яйца",
+      "250 мл мясного бульона без овощей",
+      "10 г сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Смешайте яйца с тёплым, но не горячим бульоном, посолите.",
+      "Процедите в две смазанные жаропрочные чашки.",
+      "Поставьте в пароварку, прикройте чашки фольгой от капель.",
+      "Готовьте 15–20 минут до 71 °C в середине и плотной нежной структуры."
+    ],
+    "tip": "Бульон перед смешиванием остудите, иначе яйцо свернётся.",
+    "visual": "steamed egg custard with beef broth",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Паровой омлет на мясном бульоне — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/carnivore-atlas-5.webp",
+    "image_cell": 13
+  },
+  {
+    "slug": "egg-butter-spread",
+    "title": "Яично-масляный паштет",
+    "minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "4 яйца",
+      "50 г размягчённого сливочного масла",
+      "Соль"
+    ],
+    "steps": [
+      "Сварите яйца вкрутую 10–11 минут и охладите в холодной воде.",
+      "Очистите, разрежьте и положите в чашу блендера.",
+      "Добавьте масло и соль, измельчите до кремовой консистенции.",
+      "Подавайте к тёплому мясу или сырным чипсам; храните в холодильнике."
+    ],
+    "tip": "Размягчите масло, но не растапливайте: так паштет получится воздушнее.",
+    "visual": "smooth boiled egg and butter spread",
+    "category": "Яйца, сыр и бульоны",
+    "description": "Яично-масляный паштет — домашний рецепт для меню карнивор с понятным составом и пошаговым приготовлением.",
+    "original": true,
+    "source": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "source_name": "FoodSafety.gov: температуры готовности",
+    "image": "assets/recipes/egg-butter-spread-20261203.webp"
   }
 ]

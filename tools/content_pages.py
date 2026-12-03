@@ -7,10 +7,18 @@ def add_content(ROOT,PAGES,add,section):
  tiles=[]
  for x in recipes:
   slug='recipe-'+x['slug'];image=f'<img class="recipe-photo" src="{x["image"]}" alt="{e(x["title"])}" width="960" height="960" loading="lazy">'
-  tiles.append(f'<a class="recipe-card" href="{slug}.html">{image}<div><span class="eyebrow">{x["minutes"]} МИН · {x["servings"]} ПОРЦИИ</span><h3>{x["title"]}</h3><p>{x["description"]}</p><span class="text-link">Готовим вместе →</span></div></a>')
+  if 'image_cell' in x:
+   cell=x['image_cell'];col=cell%3;row=cell//3
+   image=f'<span class="recipe-photo recipe-atlas" role="img" aria-label="{e(x["title"],quote=True)}" style="background-image:url({x["image"]});background-position:{col*50}% {row*25}%"></span>'
+  tiles.append(f'<a class="recipe-card" data-category="{e(x.get("category",""),quote=True)}" data-search="{e(x["title"]+" "+" ".join(x["ingredients"]),quote=True)}" href="{slug}.html">{image}<div><span class="eyebrow">{x["minutes"]} МИН · {x["servings"]} ПОРЦИИ</span><h3>{x["title"]}</h3><p>{x["description"]}</p><span class="text-link">Готовим вместе →</span></div></a>')
   body=f'<article class="recipe-article"><a class="text-link" href="food.html">← Все рецепты</a><div class="recipe-heading"><div><span class="eyebrow">НА КУХНЕ ХИЩНИЦЫ</span><h1>{x["title"]}</h1><p>{x["description"]}</p><p class="recipe-meta">{x["minutes"]} минут · {x["servings"]} порции</p></div>{image}</div><div class="recipe-method"><section><h2>Что понадобится</h2><ul>'+''.join('<li>'+e(i)+'</li>' for i in x['ingredients'])+'</ul></section><section><h2>Как приготовить</h2><ol>'+''.join('<li>'+e(i)+'</li>' for i in x['steps'])+f'</ol><p class="recipe-tip">{x["tip"]}</p></section></div><p class="recipe-source">Редакционная адаптация на русском по мотивам рецепта <a href="{e(x["source"],quote=True)}">{e(x["source_name"])}</a>. Количество ингредиентов и способ подачи адаптированы. Фотоиллюстрация создана специально для этого рецепта.</p></article>'
+  if x.get('original'):
+   start=body.index('<p class="recipe-source">')
+   body=body[:start]+f'<p class="recipe-source">Редакционный рецепт «Дневника Хищницы». Фотоиллюстрация блюда создана с помощью ИИ. Температуры готовности: <a href="{e(x["source"],quote=True)}">{e(x["source_name"])}</a>.</p></article>'
   add(slug,x['title'],x['description'],body)
- add('food','Что мы едим','25 рецептов: мясо, рыба, яйца и сыр. Ингредиенты и пошаговое приготовление.',section('Мясо. Огонь.<br><em>И удовольствие.</em>','<p class="food-intro">Двадцать пять идей для домашней кухни: от рибая до нежного паштета. Русские адаптации рецептов американских и европейских авторов. Выбирайте блюдо и открывайте пошаговый рецепт.</p><div class="recipe-grid">'+''.join(tiles)+'</div>','НА КУХНЕ ХИЩНИЦЫ'))
+ categories=sorted({x.get('category','') for x in recipes})
+ controls='<div class="recipe-tools"><label for="recipe-search">Найти свой рецепт</label><input id="recipe-search" type="search" placeholder="Например: говядина, яйца, лосось"><label for="recipe-category">Раздел</label><select id="recipe-category"><option value="">Все рецепты</option>'+''.join(f'<option>{e(c)}</option>' for c in categories)+'</select><p id="recipe-count" aria-live="polite">Найдено рецептов: '+str(len(recipes))+'</p></div>'
+ add('food','Что мы едим',f'{len(recipes)} рецептов для меню карнивор: мясо, птица, рыба, яйца и сыр. Ингредиенты, картинки и пошаговое приготовление.',section('Хищный аппетит.<br><em>Сто способов.</em>','<p class="food-intro">100 рецептов для меню карнивор: от румяного стейка до нежного суфле. Мясо, птица, рыба, яйца; в части рецептов — молочные продукты. Выбирайте то, что подходит вам. Время приготовления ориентировочное, готовность проверяйте термометром.</p>'+controls+'<div class="recipe-grid">'+''.join(tiles)+'</div><p id="recipe-empty" hidden>По этому запросу рецептов пока нет. Попробуйте другой продукт.</p><script src="recipes.js?v=20261203" defer></script>','НА КУХНЕ ХИЩНИЦЫ'))
  posts_path=ROOT/'max-posts.json'
  if not posts_path.exists():return
  posts=json.loads(posts_path.read_text())

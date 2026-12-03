@@ -6,12 +6,12 @@
    const center=Math.floor(pointer*(surface.length-1));
    for(let i=0;i<surface.length;i++){
     const distance=i-center;
-    const kick=Math.exp(-distance*distance/90)*Math.min(force*75,650)*Math.exp(-Math.max(0,-surface[i].y)/60);
-    surface[i].v=900*Math.tanh((surface[i].v-kick)/900);
+    const kick=Math.exp(-distance*distance/150)*Math.min(force*105,980)*Math.exp(-Math.max(0,-surface[i].y)/100);
+    surface[i].v=1250*Math.tanh((surface[i].v-kick)/1250);
    }
   },
   step(surface,dt){
-   const acceleration=surface.map((s,i)=>-42*s.y+130*(surface[Math.max(0,i-1)].y+surface[Math.min(surface.length-1,i+1)].y-2*s.y)-9*s.v);
+   const acceleration=surface.map((s,i)=>-34*s.y+145*(surface[Math.max(0,i-1)].y+surface[Math.min(surface.length-1,i+1)].y-2*s.y)-7.5*s.v);
    surface.forEach((s,i)=>{s.v+=acceleration[i]*dt;s.y+=s.v*dt});
   }
  };

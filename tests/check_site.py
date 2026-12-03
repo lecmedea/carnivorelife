@@ -35,10 +35,10 @@ class SiteChecks(unittest.TestCase):
    buttons.append(re.search(r'<button class="menu-toggle".*?</button>',html).group())
    self.assertEqual(html.count('id="mobile-menu"'),1,page.name)
    self.assertIn('ui.js?v=20261111-mobile-top2',html,page.name)
-   self.assertIn('luxury.css?v=20261111-mobile-top2',html,page.name)
+   self.assertIn('luxury.css?v=20261203-v2',html,page.name)
   self.assertEqual(len(set(buttons)),1)
   self.assertNotIn('home-fashion',(ROOT/'index.html').read_text())
-  self.assertIn('fashion-sprite wine',(ROOT/'about.html').read_text())
+  self.assertIn('assets/alena-about-20261203.jpg',(ROOT/'about.html').read_text())
  def test_published_review_sources_are_redacted(self):
   html=(ROOT/'reviews.html').read_text()
   self.assertNotIn('assets/reviews/',html)

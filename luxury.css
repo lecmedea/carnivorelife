@@ -69,3 +69,32 @@
 @media(prefers-reduced-motion:reduce){.mobile-submenu::details-content,.mobile-submenu>summary .icon{transition:none}}
 .back-to-top{display:none}
 @media(max-width:1100px){.back-to-top:not([hidden]){position:fixed;right:20px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:2147483001;display:grid;place-items:center;width:52px;height:52px;padding:0;border:1px solid #b69b64;border-radius:50%;background:#faf5e9;color:#8f1730;box-shadow:0 4px 18px #20120e30;isolation:isolate;touch-action:manipulation}.back-to-top .icon{width:25px;height:25px;transform:rotate(180deg);pointer-events:none}}
+
+/* Full-length portrait supplied for the About page. */
+.fashion-stage>.about-portrait{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+
+/* Supplied portraits: alternate scale while keeping every figure in frame. */
+.fashion-stage>.page-portrait{display:block;align-self:end;width:100%;height:var(--portrait-height);object-fit:contain;object-position:center bottom;mix-blend-mode:multiply}
+.portrait-large{--portrait-height:100%}.portrait-medium{--portrait-height:92%}.portrait-small{--portrait-height:84%}
+
+.fashion-stage:has(>.page-portrait){background:var(--paper)}
+
+/* Recipe atlas cells keep a distinct picture for each recipe. */
+.recipe-atlas{background-size:300% 500%;background-repeat:no-repeat;padding:0!important}
+.recipe-card[hidden]{display:none}
+.recipe-tools{display:grid;grid-template-columns:2fr 1fr;gap:10px 24px;margin-top:34px;align-items:center}
+.recipe-tools label{font-size:12px;letter-spacing:.06em}.recipe-tools label[for=recipe-search]{grid-column:1;grid-row:1}.recipe-tools label[for=recipe-category]{grid-column:2;grid-row:1}
+.recipe-tools input,.recipe-tools select{font:inherit;padding:15px 18px;background:#fffdf8;border:1px solid #cfc3af;border-radius:0;width:100%;margin:0;min-width:0}
+.recipe-tools input{grid-column:1;grid-row:2}.recipe-tools select{grid-column:2;grid-row:2}.recipe-tools p{grid-column:1/-1;font-size:13px}
+@media(max-width:600px){.recipe-tools{grid-template-columns:1fr}.recipe-tools label[for=recipe-category]{grid-column:1;grid-row:3}.recipe-tools select{grid-column:1;grid-row:4}}
+
+/* Personal archive: the viewBox crops away collage gutters, preserving photo content. */
+.transformation-section{padding:90px max(7%,calc((100vw - 1282px)/2));background:#211b17;color:#f4eee3;border-block:1px solid #a58a5a;position:relative}
+.transformation-intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:50px}.transformation-intro h2{font-size:clamp(42px,5.5vw,78px);line-height:1.04;letter-spacing:-.045em;margin:25px 0 0}.transformation-intro h2 em{color:#dcaf8b}.transformation-intro .eyebrow{color:#d9b88b}.transformation-intro p{color:#c9c1b6;font-size:15px}.transformation-intro .transformation-lead{color:#f4eee3;font-size:20px;line-height:1.45}.transformation-intro .text-link{color:#e4bd92;border-color:#a08563}
+.transformation-mosaic{display:grid;grid-template-columns:1fr 1fr;gap:42px 24px;align-items:start}.transformation-pair{min-width:0}.transformation-pair-title{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #b9976c70;padding:14px 0;font-size:10px;letter-spacing:.09em;text-transform:uppercase}.transformation-pair-title span{color:#c9b499}.transformation-pair-title b{font-weight:500;color:#f0d8b9}
+.transformation-duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}.transformation-photo{position:relative;overflow:hidden;margin:0;background:#30261f;isolation:isolate}.transformation-photo svg{display:block;width:100%;height:100%}.transformation-duo .transformation-photo{aspect-ratio:.48}.transformation-photo figcaption{position:absolute;left:12px;bottom:12px;padding:7px 11px;background:#211b17db;color:#fff4df;font-size:10px;letter-spacing:.11em;text-transform:uppercase}.transformation-photo.now figcaption{background:#8c2431e8}.transformation-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}.transformation-details .transformation-photo{aspect-ratio:1}.transformation-details figcaption{display:none}.transformation-note{max-width:780px;color:#a99e8f;font-size:11px;line-height:1.7;margin:30px 0 0}
+@media(max-width:700px){.transformation-section{padding:60px 7%}.transformation-intro{grid-template-columns:1fr;gap:24px;margin-bottom:30px}.transformation-intro .transformation-lead{font-size:18px}.transformation-mosaic{grid-template-columns:1fr;gap:32px}.transformation-pair-title{font-size:9px}.transformation-duo{gap:8px}.transformation-details{gap:8px;margin-top:8px}.transformation-photo figcaption{left:7px;bottom:7px;font-size:9px;padding:5px 8px}}
+
+.transformation-duo .transformation-photo{aspect-ratio:var(--comparison-ratio,.5)}
+
+.transformation-column{display:grid;gap:38px;align-content:start;min-width:0}
