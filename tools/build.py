@@ -174,7 +174,7 @@ for path in ROOT.glob('*.html'):
  text=text.replace('href="logo.svg"','href="favicon.svg?v=lion-2"') if '<link rel="icon" href="logo.svg"' in text else text
  for asset in ['style.css','luxury.css','icons.css','privacy.css','ui.js','app.js','liquid-physics.js','privacy.js','intake.js','commerce.js','scroll-top.js']:
   text=text.replace('="'+asset+'"','="'+asset+'?v=20261111-mobile-top2"')
- text=text.replace('luxury.css?v=20261111-mobile-top2','luxury.css?v=20261203-v2').replace('app.js?v=20261111-mobile-top2','app.js?v=20261203-v2').replace('liquid-physics.js?v=20261111-mobile-top2','liquid-physics.js?v=20261203-v2').replace('salon.css?v=20261111-mobile-top2','salon.css?v=20261203-v2')
+ text=text.replace('luxury.css?v=20261111-mobile-top2','luxury.css?v=20261203-v2').replace('app.js?v=20261111-mobile-top2','app.js?v=20261203-v3').replace('liquid-physics.js?v=20261111-mobile-top2','liquid-physics.js?v=20261203-v2').replace('salon.css?v=20261111-mobile-top2','salon.css?v=20261203-v2')
  text=text.replace('src="logo.svg"','src="logo.svg?v=lion-2"')
  # Keep repeated builds idempotent, including preserved legacy pages.
  seen_assets=set()
