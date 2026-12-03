@@ -14,7 +14,21 @@ def icon(name):
 def link(href,label,cls='text-link'):
  return f'<a class="{cls}" href="{e(href,quote=True)}">{label} {icon("arrow")}</a>'
 PORTRAITS={'about': {'alt': 'Алёна в тёмном костюме и зелёной блузке с блокнотом', 'size': 'medium'}, 'services': {'alt': 'Алёна в светлой блузке и чёрной юбке с планшетом', 'size': 'large'}, 'events': {'alt': 'Алёна в бронзовом платье и коричневом пальто', 'size': 'large'}, 'club': {'alt': 'Алёна в малиновой кофте со стеклянным контейнером еды', 'size': 'small'}, 'retreats': {'alt': 'Алёна в чёрном брючном костюме', 'size': 'medium'}, 'nutrition': {'alt': 'Алёна в платье в горошек и красном фартуке', 'size': 'large'}}
+SERVICE_SCENES={
+ 'individual': 'Алёна с личным планом сопровождения',
+ 'marathons': 'Алёна ведёт программу групповой поддержки',
+ 'menu': 'Алёна составляет меню с мясом и яйцами',
+ 'consultation': 'Алёна на личной онлайн-консультации',
+ 'analyses': 'Алёна объясняет обозначения в результатах анализов'
+}
+SERVICE_SIZES={'individual': (1024, 1536), 'marathons': (1078, 1459), 'menu': (1312, 1199), 'consultation': (1199, 1312), 'analyses': (1312, 1199)}
 def sprite(variant='wine',cls=''):
+ if variant in SERVICE_SCENES:
+  return f'<img class="service-scene" src="assets/services/alena-{variant}.webp" alt="{SERVICE_SCENES[variant]}" width="{SERVICE_SIZES[variant][0]}" height="{SERVICE_SIZES[variant][1]}" fetchpriority="high">'
+ if variant in ['club','retreats']:
+  portrait=PORTRAITS[variant]
+  return f'<img class="page-portrait portrait-{portrait["size"]} portrait-cutout" src="assets/alena-{variant}-cutout.webp" alt="{portrait["alt"]}" width="1024" height="1536" fetchpriority="high">'
+
  if variant in PORTRAITS:
   portrait=PORTRAITS[variant]
   return f'<img class="page-portrait portrait-{portrait["size"]}" src="assets/alena-{variant}-20261203.jpg" alt="{portrait["alt"]}" width="941" height="1672" fetchpriority="high">'
@@ -30,7 +44,7 @@ def cards(items):
  return '<div class="editorial-grid">'+''.join(f'<article class="editorial-card">{icon("calendar" if h=="marathons.html" else "diamond" if h in ["club.html","retreats.html"] else "spark")}<span class="eyebrow">{k}</span><h3>{t}</h3><p>{b}</p>{link(h,l)}</article>' for k,t,b,h,l in items)+'</div>'
 def service_card(s,i):
  price=s.get('price_range') or ('Стоимость — '+str(s['price'])+' ₽' if s['price'] else 'Условия — лично')
- return f'<article class="editorial-card service-tile"><span class="eyebrow">0{i} / {s["eyebrow"]}</span><h3>{s["title"]}</h3><p>{s["intro"]}</p><span class="price">{price}</span>{link(s["id"]+".html","Подробнее")}</article>'
+ return f'<article class="editorial-card service-tile"><img class="service-scene-thumb" src="assets/services/alena-{s["id"]}.webp" alt="{SERVICE_SCENES[s["id"]]}" width="512" height="512" loading="lazy"><span class="eyebrow">0{i} / {s["eyebrow"]}</span><h3>{s["title"]}</h3><p>{s["intro"]}</p><span class="price">{price}</span>{link(s["id"]+".html","Подробнее")}</article>'
 NAV_GROUPS=[('index','Главная','home',[]),('about','Обо мне','person',[]),('services','Услуги','diamond',[('individual','Сопровождение'),('marathons','Марафоны'),('menu','Меню питания'),('consultation','Консультация'),('analyses','Анализы'),('checkout','Оформление'),('questionnaires','Анкеты'),('questionnaire-individual','Личная анкета'),('questionnaire-marathon','Анкета марафона')]),('reviews','Отзывы','gallery',[]),('events','Афиша','calendar',[]),('club','Клуб','spark',[]),('retreats','Ретриты','diamond',[]),('nutrition','О питании','leaf',[]),('food','Что мы едим','food',[]),('diary','Дневник','book',[]),('articles','Статьи','document',[]),('faq','Вопросы','question',[]),('contacts','Контакты','phone',[('documents','Документы'),('privacy','Приватность'),('consent','Согласие')])]
 SUBPAGE_ICONS={'individual':'person','marathons':'calendar','menu':'food','consultation':'question','analyses':'spark','checkout':'shield','privacy':'shield','consent':'shield'}
 def header(current=''):
@@ -68,7 +82,7 @@ def reviews_markup():
 services=CONFIG['services']
 add('services','Услуги Алёны','Индивидуальное сопровождение, марафоны, меню и образовательные консультации с Алёной.',hero('ЛИЧНО И В КРУГУ СВОИХ','Ваш путь.<br><em>Моя поддержка.</em>','Выберите формат, в котором вам будет комфортно. Начать можно с простого разговора.','services')+section('Внимание <em>к вам.</em>','<div class="editorial-grid">'+''.join(service_card(s,i) for i,s in enumerate(services,1))+'</div>')+note('Я не врач. Не ставлю диагнозы, не назначаю лечение и не отменяю назначения. Изменения питания при заболеваниях обсуждайте с лечащим врачом.')+cta())
 for s in services:
- body=hero(s['eyebrow'],s['title'],s['intro'],'navy' if s['id']=='analyses' else 'emerald')
+ body=hero(s['eyebrow'],s['title'],s['intro'],s['id'])
  body+=section('Как это <em>устроено.</em>','<ol class="steps">'+''.join(f'<li><span>0{i}</span><p>{text}</p></li>' for i,text in enumerate(s['items'],1))+'</ol>')
  if s['id']=='analyses':body+=section('Вопросы, с которыми<br>можно <em>пойти к врачу.</em>','<p>В прошедших марафонах я бесплатно помогала участникам разобраться в обозначениях показателей и подготовить вопросы специалисту. Это мой рассказ о работе в группе, а не отзыв клиента и не медицинское заключение.</p><p>Образовательная консультация — 500–2 500 ₽. Итоговая стоимость зависит от согласованного объёма.</p>')
  body+=section('Следующий шаг',f'<p>Уточним запрос, длительность, объём и стоимость до начала работы.</p>{link("checkout.html?service="+s["id"],"Выбрать услугу","button primary")} '+link(MAX,'Задать вопрос'))
@@ -174,7 +188,8 @@ for path in ROOT.glob('*.html'):
  text=text.replace('href="logo.svg"','href="favicon.svg?v=lion-2"') if '<link rel="icon" href="logo.svg"' in text else text
  for asset in ['style.css','luxury.css','icons.css','privacy.css','ui.js','app.js','liquid-physics.js','privacy.js','intake.js','commerce.js','scroll-top.js']:
   text=text.replace('="'+asset+'"','="'+asset+'?v=20261111-mobile-top2"')
- text=text.replace('luxury.css?v=20261111-mobile-top2','luxury.css?v=20261203-v2').replace('app.js?v=20261111-mobile-top2','app.js?v=20261203-v3').replace('liquid-physics.js?v=20261111-mobile-top2','liquid-physics.js?v=20261203-v2').replace('salon.css?v=20261111-mobile-top2','salon.css?v=20261203-v2')
+ text=text.replace('luxury.css?v=20261111-mobile-top2','luxury.css?v=20261203-v4').replace('app.js?v=20261111-mobile-top2','app.js?v=20261203-v3').replace('liquid-physics.js?v=20261111-mobile-top2','liquid-physics.js?v=20261203-v2').replace('salon.css?v=20261111-mobile-top2','salon.css?v=20261203-v2')
+ text=text.replace('style.css?v=20261111-mobile-top2','style.css?v=20261203-v4')
  text=text.replace('src="logo.svg"','src="logo.svg?v=lion-2"')
  # Keep repeated builds idempotent, including preserved legacy pages.
  seen_assets=set()

@@ -98,3 +98,20 @@
 .transformation-duo .transformation-photo{aspect-ratio:var(--comparison-ratio,.5)}
 
 .transformation-column{display:grid;gap:38px;align-content:start;min-width:0}
+
+/* Portraits sit above the patterned decoration and retain true alpha. */
+.fashion-stage>.portrait-cutout,.fashion-stage>.service-scene{position:relative;z-index:2;mix-blend-mode:normal}
+.fashion-stage>.service-scene{display:block;align-self:end;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+.fashion-stage:has(>.service-scene){background:var(--paper)}
+.service-scene-thumb{display:block;width:100%;height:220px;object-fit:contain;object-position:center bottom;margin:0 0 26px}
+.club-theme .fashion-stage::before,.retreat-theme .fashion-stage::before{z-index:0;pointer-events:none}
+/* All four comparisons share the same rows and frame dimensions. */
+.transformation-mosaic{align-items:stretch}
+.transformation-pair{display:grid;grid-template-rows:auto 1fr}
+.transformation-duo .transformation-photo{aspect-ratio:auto;height:520px;background:#30261f}
+.transformation-archive{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:26px}
+.transformation-archive .transformation-photo{aspect-ratio:1}.transformation-archive figcaption{display:none}
+@media(min-width:1500px){.transformation-duo .transformation-photo{height:580px}}
+@media(max-width:700px){.transformation-duo .transformation-photo{height:410px}.transformation-archive{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:20px}.service-scene-thumb{height:200px}}
+
+@media(max-width:700px){.fashion-stage:has(>.service-scene){height:auto}.fashion-stage>.service-scene{height:auto;object-position:center top}}
