@@ -1,0 +1,40 @@
+<h1>Материалы сайта</h1>
+<p>Добавляйте отзывы, статьи и анонсы с телефона или компьютера. Для публикации понадобится вход в GitHub и доступ к репозиторию.</p>
+<form id="editor-form" class="editor-form">
+  <label for="editor-kind">Раздел сайта</label>
+  <select id="editor-kind" name="kind">
+    <option value="marathons">Марафоны</option>
+    <option value="reviews">Отзывы</option>
+    <option value="articles">Статьи</option>
+  </select>
+  <label for="editor-item">Запись</label>
+  <select id="editor-item" name="item"><option value="">Добавить новую</option></select>
+  <label for="editor-title">Заголовок</label>
+  <input id="editor-title" name="title" required maxlength="140">
+  <label for="editor-body">Текст</label>
+  <textarea id="editor-body" name="body" rows="8" required maxlength="24000"></textarea>
+  <div data-kind="marathons">
+    <label for="editor-date">Дата старта</label>
+    <input id="editor-date" type="date" name="date">
+  </div>
+  <div data-kind="reviews" hidden>
+    <label for="editor-source">Подпись (необязательно)</label>
+    <input id="editor-source" name="source" placeholder="Участница марафона" maxlength="140">
+  </div>
+  <div data-kind="articles" hidden>
+    <label for="editor-url">Ссылка на полную статью (необязательно)</label>
+    <input id="editor-url" type="url" name="url" placeholder="https://">
+  </div>
+  <div class="contact-buttons">
+    <button class="button primary" type="submit" id="editor-copy" disabled>Подготовить и скопировать</button>
+    <button class="button" type="button" id="editor-remove" hidden>Убрать эту запись</button>
+  </div>
+</form>
+<div id="editor-publish" hidden>
+  <h2>Опубликовать на сайте</h2>
+  <p>Откройте GitHub, замените весь текст файла скопированным, нажмите <b>Commit changes</b> и сохраните в ветку <b>main</b>.</p>
+  <p><a class="button primary" href="https://github.com/lecmedea/carnivorelife/edit/main/editorial-updates.json" target="_blank" rel="noopener">Открыть файл в GitHub</a></p>
+  <details><summary>Показать текст для ручного копирования</summary><textarea id="editor-output" aria-label="Готовый текст файла" readonly rows="7"></textarea></details>
+</div>
+<p id="editor-status" role="status">Загружаю опубликованные материалы…</p>
+<script src="editorial-updates.js" defer></script><script src="editor.js" defer></script>

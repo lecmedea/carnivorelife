@@ -28,10 +28,10 @@ def add_content(ROOT,PAGES,add,section):
    if m['type']=='video':
     media+=f'<figure class="journal-video {"circle-video" if x.get("circle") else ""}"><video controls playsinline preload="none" poster="{m.get("poster","")}" src="{m["src"]}" aria-label="{e(x["title"],quote=True)}"></video><figcaption><time datetime="{x["date"]}">{x["date_label"]}</time></figcaption></figure>'
    else:media+=f'<img class="journal-photo" src="{m["src"]}" alt="{e(x["title"],quote=True)}" loading="lazy">'
-  paras=''.join('<p>'+e(p).replace('\n','<br>')+'</p>' for p in x['text'].split('\n\n') if p.strip())
-  extra_links=''.join(f'<a class="text-link" href="{e(a["href"],quote=True)}">{e(a["text"])}</a>' for a in x.get('links',[]))
+  paras=''.join('<p>'+e(p.strip()).replace('\n','<br>')+'</p>' for p in x['text'].split('\n\n') if p.strip())
+  extra_links=''.join(f'<a class="text-link" href="{e(a["href"],quote=True)}">{e(a["text"].strip())}</a>' for a in x.get('links',[]))
   body=f'<article class="journal-article"><a class="text-link" href="{category}.html">← К разделу</a><span class="eyebrow">АЛЁНА · ЛИЧНЫЙ ДНЕВНИК</span><h1>{e(x["title"])}</h1><time class="date-badge" datetime="{x["date"]}">{x["date_label"]} · {x["time"]}</time><div class="journal-media">{media}</div><div class="journal-prose">{paras}{extra_links}</div></article>'
-  add(slug,x['title'],x['text'][:150] or x['title'],body)
+  add(slug,x['title'],' '.join(x['text'].split())[:150] or x['title'],body)
   cover=next((m for m in x.get('media',[]) if m['type']=='image'),None)
   pic=f'<img src="{cover["src"]}" alt="" loading="lazy">' if cover else ''
   if x.get('circle') and media:tile=f'<article class="journal-card journal-circle-card">{media}<a href="{slug}.html"><h3>{e(x["title"])}</h3></a></article>'
@@ -40,7 +40,8 @@ def add_content(ROOT,PAGES,add,section):
  for category,tiles in categories.items():
   if not tiles:continue
   block=section('Свежие <em>записи.</em>','<div class="journal-grid">'+''.join(tiles)+'</div>','ИЗ ЖИЗНИ ХИЩНИЦЫ')
-  if category in ['diary','articles']:
+  if category=='diary':continue
+  if category=='articles':
    title='Личный дневник' if category=='diary' else 'Статьи и заметки';intro='Моменты, разговоры и короткие видео из моей жизни.' if category=='diary' else 'Мои мысли о еде, привычках и повседневной жизни.'
    add(category,title,intro,section(title,f'<p>{intro}</p>')+block)
   else:

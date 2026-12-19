@@ -27,25 +27,26 @@ class SiteChecks(unittest.TestCase):
     if u.fragment and target.suffix=='.html':
      t=Links();t.feed(target.read_text());self.assertIn(u.fragment,t.ids,f'{path.name}: {link}')
  def test_real_review_assets_exist(self):
-  self.assertGreaterEqual(len(list((ROOT/'assets/reviews-redacted').glob('*.webp'))),35)
+  self.assertGreaterEqual(len(list((ROOT/'assets/reviews-redacted').glob('*.webp'))),20)
  def test_shared_navigation_and_clear_hero(self):
   buttons=[]
   for page in ROOT.glob('*.html'):
+   if page.stem=='diary':continue
    html=page.read_text()
    buttons.append(re.search(r'<button class="menu-toggle".*?</button>',html).group())
    self.assertEqual(html.count('id="mobile-menu"'),1,page.name)
-   self.assertIn('ui.js?v=20261204-v1',html,page.name)
-   self.assertIn('luxury.css?v=20261204-v1',html,page.name)
+   self.assertIn('ui.js?v=20261219-v1',html,page.name)
+   self.assertIn('luxury.css?v=20261219-v1',html,page.name)
   self.assertEqual(len(set(buttons)),1)
   self.assertNotIn('home-fashion',(ROOT/'index.html').read_text())
   self.assertIn('assets/alena-about-20261203.jpg',(ROOT/'about.html').read_text())
  def test_published_review_sources_are_redacted(self):
   html=(ROOT/'reviews.html').read_text()
   self.assertNotIn('assets/reviews/',html)
-  self.assertEqual(html.count('data-review='),35)
+  self.assertEqual(html.count('data-review='),len(json.loads((ROOT/'review-catalog.json').read_text())['items']))
  def test_salon_and_footer(self):
   html=(ROOT/'reviews.html').read_text()
-  self.assertEqual(html.count('class="salon-frame '),35)
+  self.assertEqual(html.count('class="salon-frame '),len(json.loads((ROOT/'review-catalog.json').read_text())['items']))
   self.assertIn('class="salon-host"',html)
   self.assertIn('aria-label="Закрыть отзыв"',html)
   for page in ROOT.glob('*.html'):
@@ -59,11 +60,15 @@ class SiteChecks(unittest.TestCase):
  def test_review_catalog_covers_all_sources(self):
   catalog=json.loads((ROOT/'review-catalog.json').read_text())
   items=catalog['items']
-  self.assertEqual(len(items),35)
-  self.assertEqual(len({item['image'] for item in items}),35)
-  self.assertEqual(len({item['source'] for item in items}),33)
-  self.assertEqual(catalog['source_file_count']-len(catalog['duplicate_files']),33)
-  for item in items:self.assertTrue((ROOT/'assets/reviews-redacted'/('review-'+item['image'])).exists())
+  photos=[photo for item in items for photo in [item['image'],*item.get('continued_in', [])]]
+  self.assertEqual(len(photos),len(set(photos)))
+  for photo in photos:
+   self.assertTrue((ROOT/'assets/reviews-redacted'/('review-'+photo)).exists())
+  for number in [37,38,40,41]:
+   self.assertNotIn(f'source-{number}.webp',photos)
+  self.assertEqual(items[0]['continued_in'],['07-gallery.webp','06-gallery.webp'])
+  self.assertEqual(items[1]['continued_in'],['source-28.webp'])
+
  def test_fireplace_has_transparent_surroundings_and_opening(self):
   from PIL import Image
   with Image.open(ROOT/'assets/palace-fireplace-cutout.webp') as image:
@@ -77,7 +82,7 @@ class SiteChecks(unittest.TestCase):
    html=page.read_text()
    self.assertNotIn('class="circle-play"',html,page.name)
    circles.extend(re.findall(r'<figure class="journal-video circle-video">.*?</figure>',html))
-  self.assertEqual(len(circles),8)
+  self.assertEqual(len(circles),4)
   for circle in circles:self.assertIn('<video controls ',circle)
  def test_single_marathon_application(self):
   for retired in ['checkout.html','questionnaires.html','questionnaire-individual.html']:

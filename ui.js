@@ -19,11 +19,32 @@
  const full=document.querySelector('#review-full'),status=document.querySelector('#review-status');
  const scroller=dialog.querySelector('.review-scroll');
  const zoom=dialog.querySelector('.review-size');
- function setOriginal(original){scroller.classList.toggle('actual-size',original);zoom?.setAttribute('aria-pressed',String(original));if(zoom){zoom.textContent=original?'Вписать в окно':'Масштаб 100%';zoom.setAttribute('aria-label',original?'Вписать отзыв в окно':'Показать отзыв в исходном масштабе')}scroller.scrollTop=0;scroller.scrollLeft=0}
+ const parts=dialog.querySelector('#review-parts');
+ function setOriginal(original){scroller.classList.toggle('actual-size',original);zoom?.setAttribute('aria-pressed',String(original));if(zoom){zoom.textContent=original?'По ширине':'Увеличить';zoom.setAttribute('aria-label',original?'Вписать отзыв в окно':'Показать отзыв в исходном масштабе')}scroller.scrollTop=0;scroller.scrollLeft=0}
  zoom?.addEventListener('click',()=>setOriginal(!scroller.classList.contains('actual-size')));
  full.addEventListener('load',()=>{status.textContent=''});
  full.addEventListener('error',()=>{status.textContent='Не удалось загрузить изображение. Попробуйте открыть другой отзыв и вернуться.'});
- function show(index){setOriginal(false);selected=(index+links.length)%links.length;status.textContent='Загружается отзыв…';full.src=links[selected].getAttribute('href');full.alt=links[selected].querySelector('img').alt;scroller.scrollTop=0;document.querySelector('#review-counter').textContent=`${selected+1} / ${links.length}`;if(full.complete&&full.naturalWidth)status.textContent=''}
+ function show(index){
+  setOriginal(false);
+  selected=(index+links.length)%links.length;
+  const link=links[selected];
+  const continuation=(link.dataset.reviewParts||'').split(',').filter(Boolean);
+  parts.replaceChildren();
+  full.alt=continuation.length?'Часть 1':link.querySelector('img').alt;
+  status.textContent='Загружается отзыв…';
+  full.src=link.getAttribute('href');
+  continuation.forEach((file,i)=>{
+   const label=document.createElement('p');
+   label.className='review-part-label';
+   label.textContent=`Часть ${i+2} из ${continuation.length+1}`;
+   const img=document.createElement('img');
+   img.alt=`Продолжение отзыва, часть ${i+2}`;
+   img.src='assets/reviews-redacted/review-'+file;
+   parts.append(label,img);
+  });
+  document.querySelector('#review-counter').textContent=`${selected+1} / ${links.length}`;
+  if(full.complete&&full.naturalWidth)status.textContent='';
+ }
  links.forEach((a,i)=>a.addEventListener('click',e=>{e.preventDefault();lastTrigger=a;show(i);dialog.showModal()}));
  dialog.querySelector('.review-close').addEventListener('click',()=>dialog.close());
  dialog.addEventListener('close',()=>lastTrigger?.focus({preventScroll:true}));

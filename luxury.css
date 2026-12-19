@@ -122,3 +122,29 @@
 #marathon-form fieldset{margin:34px 0;border:0;border-top:1px solid var(--line);padding:24px 0}#marathon-form legend{font-size:25px;padding:0 18px 0 0;letter-spacing:-.6px}#marathon-form legend span{font-size:11px;letter-spacing:2px;color:var(--red);margin-right:10px}.marathon-fields{display:grid;grid-template-columns:1fr 1fr;gap:24px}.marathon-field:has(textarea){grid-column:1/-1}.marathon-field label{display:block;font-size:14px;line-height:1.6;margin-bottom:9px}.marathon-field label span{color:var(--red)}.marathon-field input,.marathon-field textarea,.marathon-field select{display:block;width:100%;min-width:0;padding:13px 15px;border:1px solid #c9c2b4;border-radius:3px;background:#fffdf8;font:inherit;font-size:16px;color:var(--ink);margin:0}.marathon-field textarea{resize:vertical}.marathon-consent{display:flex;gap:12px;align-items:flex-start;font-size:12px;line-height:1.7}.marathon-consent input{margin-top:5px}.marathon-consent a{text-decoration:underline}.marathon-actions{display:flex;gap:16px;flex-wrap:wrap;margin:28px 0}.marathon-actions .button:not(.primary){border:1px solid #c3b08e;background:transparent}.marathon-actions button:disabled{opacity:.45;cursor:not-allowed;transform:none}.marathon-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}.marathon-error{color:#8b1730;font-size:14px}#marathon-printout{display:none}
 @media(max-width:600px){.marathon-application{padding:0 22px;margin-top:42px}.marathon-fields{grid-template-columns:1fr}.marathon-field{grid-column:1/-1}#marathon-form legend{font-size:22px}}
 @media print{body>*{display:none!important}#marathon-printout{display:block!important;color:#111;font:12pt/1.5 Arial,sans-serif;padding:0}#marathon-printout h1{white-space:normal;font-size:22pt;letter-spacing:0}#marathon-printout h2{font-size:16pt;letter-spacing:0;break-after:avoid}#marathon-printout h3{font-size:11pt;font-weight:bold;letter-spacing:0;margin-bottom:4px;break-after:avoid}#marathon-printout p{color:#111;font-size:11pt;margin-top:0;white-space:pre-wrap}#liquid{display:none!important}@page{size:A4;margin:18mm}}
+
+.contact-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem 1rem}
+.contact-buttons .button{margin:0}
+.page-cta>.contact-buttons{justify-content:flex-end}
+#home-diary-link{margin:0 0 1.75rem}
+.retreat-hero .fashion-stage{min-height:0;display:grid;align-items:center;background:none}
+.retreat-hero .fashion-stage::before,.retreat-hero .fashion-stage::after,.retreat-hero .stage-caption{display:none}
+.retreat-scene{margin:0;width:100%}
+.retreat-scene img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 18px 42px #281a1829}
+.retreat-scene figcaption{margin:.75rem 0 0;font-size:.78rem}
+.editorial-updates[hidden]{display:none}
+.update-card blockquote{margin:0}
+.update-card h3{overflow-wrap:anywhere}
+.update-card p{white-space:pre-line;overflow-wrap:anywhere}
+.update-card details summary{cursor:pointer;color:#a71034}
+.editorial-updates[data-updates="marathons"] .editorial-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.update-card .contact-buttons{margin-top:1rem}
+@media(max-width:700px){.page-cta>.contact-buttons{justify-content:flex-start}.retreat-hero .fashion-stage{padding:0;margin-top:1rem}}
+.editor-page{max-width:920px;margin-inline:auto}
+.editor-form{display:grid;gap:.7rem;margin-block:2rem;padding:clamp(1rem,4vw,2rem);border:1px solid #8b735d4d}
+.editor-form>div[data-kind]:not([hidden]){display:grid;gap:.55rem}
+.editor-form input,.editor-form select,.editor-page textarea{box-sizing:border-box;width:100%;font:inherit;color:inherit;background:#fffdf9;border:1px solid #8b735d70;border-radius:.25rem;padding:.65rem .8rem}
+.editor-form label{font-weight:600}
+.editor-form .contact-buttons{margin-top:.55rem}
+.editor-page summary{cursor:pointer;text-decoration:underline}
+.editor-page textarea{resize:vertical}
