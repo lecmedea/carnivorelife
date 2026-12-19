@@ -73,12 +73,13 @@ def service_card(s,i):
 NAV_GROUPS=[('index','Главная','home',[]),('about','Обо мне','person',[]),('services','Услуги','diamond',[('individual','Сопровождение'),('marathons','Марафоны'),('menu','Меню питания'),('consultation','Консультация'),('analyses','Анализы'),('questionnaire-marathon','Анкета марафона')]),('reviews','Отзывы','gallery',[]),('events','Афиша','calendar',[]),('club','Клуб','spark',[]),('retreats','Ретриты','diamond',[]),('nutrition','О питании','leaf',[]),('food','Что мы едим','food',[]),('diary','Дневник','book',[]),('articles','Статьи','document',[]),('faq','Вопросы','question',[]),('contacts','Контакты','phone',[('documents','Документы'),('privacy','Приватность'),('consent','Согласие')])]
 SUBPAGE_ICONS={'individual':'person','marathons':'calendar','menu':'food','consultation':'question','analyses':'spark','checkout':'shield','privacy':'shield','consent':'shield'}
 def header(current=''):
+ nav_groups=[group for group in NAV_GROUPS if not (current=='index' and group[0]=='diary')]
  def item(p,t,symbol):
   if p=='diary':
    return f'<a href="{MAX_CHANNEL}">{icon(symbol)}<span>{t}</span></a>'
   return f'<a href="{p}.html"'+(' aria-current="page"' if p==current else '')+f'>{icon(symbol)}<span>{t}</span></a>'
  groups=[]
- for p,t,symbol,children in NAV_GROUPS:
+ for p,t,symbol,children in nav_groups:
   sub='<div class="nav-submenu">'+''.join(item(cp,ct,SUBPAGE_ICONS.get(cp,'document')) for cp,ct in children)+'</div>' if children else ''
   toggle=f'<button class="nav-expand" aria-label="Подразделы: {t}" aria-expanded="false">{icon("chevron")}</button>' if children else ''
   groups.append(f'<div class="nav-group">{item(p,t,symbol)}{toggle}{sub}</div>')
@@ -87,7 +88,7 @@ def header(current=''):
   sublinks=''.join(item(cp,ct,SUBPAGE_ICONS.get(cp,'document')) for cp,ct in children)
   accordion=(f'<details class="mobile-submenu" name="mobile-sections"><summary aria-label="Подразделы: {title}">{icon("chevron")}</summary><div class="mobile-submenu-links">{sublinks}</div></details>' if children else '')
   return f'<div class="mobile-group">{item(p,title,symbol)}{accordion}</div>'
- mobile=''.join(mobile_group(*group) for group in NAV_GROUPS)
+ mobile=''.join(mobile_group(*group) for group in nav_groups)
  return f'<a class="skip" href="#main">Перейти к содержанию</a><header class="site-header"><a class="brand" href="index.html" aria-label="Дневник Хищницы — на главную"><img src="assets/brand-paw.png" alt="" width="48" height="60"><span>Дневник<br><b>Хищницы</b></span></a><nav class="desktop-nav" aria-label="Основная навигация">{rows}</nav><div class="header-actions"><a class="home-shortcut" href="index.html" aria-label="Главная">{icon("home")}</a><button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">Меню {icon("menu")}</button></div></header><nav id="mobile-menu" class="mobile-menu" aria-label="Мобильное меню" hidden>{mobile}</nav>'
 def footer():
  return '<footer class="site-footer"><a class="brand" href="index.html"><img src="assets/brand-paw.png" width="48" height="60" alt="След львицы"><span>Дневник<br><b>Хищницы</b></span></a>'+social_links()+'<div class="footer-nav"><a href="documents.html">Документы и условия</a></div><p>Health-коучинг и личный опыт. Не медицинская помощь. Результаты индивидуальны.<br>© 2026 Дневник Хищницы</p><button class="effects" aria-pressed="true">Сочный кровавый режим: вкл.</button></footer>'
@@ -247,8 +248,7 @@ for path in ROOT.glob('*.html'):
   for title,answer in [('Ты врач или диетолог?',FAQ_EXPERT),('Как долго длится сопровождение?',FAQ_DURATION)]:
    text=re.sub(r'(<summary>'+re.escape(title)+r'.*?</summary>)<p>.*?</p>',lambda m:m[1]+'<p>'+answer+'</p>',text)
   text=re.sub(r'<div class="home-review-preview">.*?</div>',lambda m:home_review_markup(),text,flags=re.S)
-  if 'id="home-diary-link"' not in text:
-   text=text.replace('<section class="journal section" id="diary">','<section class="journal section" id="diary"><div id="home-diary-link" class="contact-buttons">'+link(MAX_CHANNEL,'Мой дневник в MAX','button primary')+'</div>')
+  text=re.sub(r'<div id="home-diary-link"[^>]*>.*?</div>','',text,flags=re.S)
   text=text.replace('Ближайший набор, программа и условия — у Алёны. Дата следующей группы будет опубликована после подтверждения.',event_items[0][2])
   for label in ['Написать мне в MAX','Написать Алёне в MAX','Написать в MAX']:
    text=re.sub(r'<a[^>]*href="'+re.escape(MAX_CHANNEL)+r'"[^>]*>\s*'+label+r'(?:(?!</a>).)*</a>',lambda m:contact_buttons(),text,flags=re.S)
