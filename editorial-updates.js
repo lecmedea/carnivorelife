@@ -40,20 +40,8 @@ function editorialCard(item, section) {
   if (typeof item.source === 'string' && item.source) {
     card.append(editorialNode('p', item.source, 'eyebrow'));
   }
-  if (kind === 'marathons') {
-    const buttons = editorialNode('div', '', 'contact-buttons');
-    const maxChat = section.dataset.maxChat === 'true';
-    const links = [
-      [section.dataset.vk, 'Записаться ВКонтакте', 'button primary'],
-      [section.dataset.max, maxChat ? 'Записаться в MAX' : 'Канал в MAX', maxChat ? 'button primary' : 'button'],
-    ];
-    for (const [href, label, className] of links) {
-      const button = editorialNode('a', label, className);
-      button.href = href;
-      buttons.append(button);
-    }
-    card.append(buttons);
-  }
+  const actions = section.querySelector('[data-update-actions]');
+  if (actions) card.append(actions.content.cloneNode(true));
   if (kind === 'articles' && typeof item.url === 'string' && /^https:\/\//i.test(item.url)) {
     const button = editorialNode('a', 'Открыть статью', 'text-link');
     button.href = item.url;

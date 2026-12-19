@@ -6,7 +6,6 @@ import json,re
 ROOT=Path(__file__).resolve().parents[1]
 CONFIG=json.loads((ROOT/'site-config.json').read_text())
 MAX_CHANNEL=CONFIG['max_url'];MAX=CONFIG['max_message_url'];BASE=CONFIG['base_url']
-MAX_LINK=MAX or MAX_CHANNEL
 VK=CONFIG['vk_message_url']
 SOCIALS=CONFIG['socials']
 PAGES={}
@@ -17,7 +16,11 @@ def icon(name):
 def link(href,label,cls='text-link'):
  return f'<a class="{cls}" href="{e(href,quote=True)}">{label} {icon("arrow")}</a>'
 def contact_buttons(max_label='Написать в MAX', vk_label='Написать ВКонтакте'):
- return '<div class="contact-buttons">'+link(VK,vk_label,'button primary')+link(MAX_LINK,max_label if MAX else 'Канал в MAX','button primary' if MAX else 'button')+'</div>'
+ buttons=[link(MAX_CHANNEL,'Канал в MAX','button primary')]
+ if MAX:
+  buttons.append(link(MAX,max_label,'button'))
+ buttons.append(link(VK,vk_label))
+ return '<div class="contact-buttons">'+''.join(buttons)+'</div>'
 
 def social_links():
  return '<div class="socials">'+''.join(f'<a href="{e(url,quote=True)}">{icon(symbol) if symbol else ""}<span>{e(label)}</span></a>' for label,url,symbol in SOCIALS)+'</div>'
@@ -95,7 +98,10 @@ def reviews_markup():
  return '<section class="salon-section palace-room" aria-label="Картинная галерея отзывов"><div class="salon-stage"><div class="pendant pendant-1"><span class="lamp-beam" aria-hidden="true"></span><button class="lamp-button" type="button" aria-label="Покачать светильник 1"><img src="assets/palace-lantern.webp" alt="" width="724" height="2172"><span class="lamp-flame" aria-hidden="true"></span></button></div><div class="pendant pendant-2"><span class="lamp-beam" aria-hidden="true"></span><button class="lamp-button" type="button" aria-label="Покачать светильник 2"><img src="assets/palace-lantern.webp" alt="" width="724" height="2172"><span class="lamp-flame" aria-hidden="true"></span></button></div><div class="salon-wall">'+''.join(review_card(n,i) for i,n in enumerate(REVIEW_CATALOG[:7]))+'</div><div class="salon-host" aria-hidden="true">'+'<img class="salon-portrait" src="assets/alena-reviews-complete.webp" alt="" width="1024" height="1536">'+'</div><div class="room-light" aria-hidden="true"></div></div><p class="salon-signature">Галерея тёплых слов</p><div class="salon-continuation" aria-label="Продолжение галереи">'+''.join(review_card(n,i+len(REVIEW_IMAGES)) for i,n in enumerate(EXTRA_REVIEWS))+'</div></section><dialog id="review-dialog" class="review-dialog" aria-label="Просмотр отзыва"><div class="review-toolbar"><span id="review-counter" aria-live="polite"></span><button type="button" class="review-size" aria-pressed="false">Увеличить</button><button type="button" class="review-close" aria-label="Закрыть отзыв">'+icon('close')+'</button></div><div class="review-scroll"><img id="review-full" alt="Увеличенный скриншот отзыва" decoding="sync"><p id="review-status" role="status"></p><div id="review-parts"></div></div><div class="review-controls"><button type="button" data-review-step="-1" aria-label="Предыдущий отзыв">'+icon('back')+'<span>Предыдущий</span></button><button type="button" data-review-step="1" aria-label="Следующий отзыв"><span>Следующий</span>'+icon('next')+'</button></div></dialog>'
 
 def updates(kind,title):
- return f'<section class="content-section editorial-updates" data-updates="{kind}" hidden><h2>{title}</h2><div class="editorial-grid" data-update-items></div><script src="editorial-updates.js" defer></script></section>'
+ actions=''
+ if kind=='marathons':
+  actions='<template data-update-actions>'+contact_buttons('Записаться в MAX','Записаться ВКонтакте')+'</template>'
+ return f'<section class="content-section editorial-updates" data-updates="{kind}" hidden><h2>{title}</h2><div class="editorial-grid" data-update-items></div>{actions}<script src="editorial-updates.js?v=max-contact" defer></script></section>'
 
 services=CONFIG['services']
 add('services','Услуги Алёны','Индивидуальное сопровождение, марафоны, меню и образовательные консультации с Алёной.',hero('ЛИЧНО И В КРУГУ СВОИХ','Ваш путь.<br><em>Моя поддержка.</em>','Выберите формат, в котором вам будет комфортно. Начать можно с простого разговора.','services')+section('Внимание <em>к вам.</em>','<div class="editorial-grid">'+''.join(service_card(s,i) for i,s in enumerate(services,1))+'</div>')+note('Я не врач. Не ставлю диагнозы, не назначаю лечение и не отменяю назначения. Изменения питания при заболеваниях обсуждайте с лечащим врачом.')+cta())
@@ -105,7 +111,7 @@ for s in services:
  if s['id']=='analyses':body+=section('Вопросы, с которыми<br>можно <em>пойти к врачу.</em>','<p>В прошедших марафонах я бесплатно помогала участникам разобраться в обозначениях показателей и подготовить вопросы специалисту. Это мой рассказ о работе в группе, а не отзыв клиента и не медицинское заключение.</p><p>Образовательная консультация — 500–2 500 ₽. Итоговая стоимость зависит от согласованного объёма.</p>')
  if s['id']=='marathons':
   body=body.replace('</section>', '</section>'+updates('marathons','Ближайшие марафоны'),1)
-  body+=section('Как записаться','<p>Напишите Алёне, чтобы задать вопросы и обсудить участие. Алёна подскажет, понадобится ли анкета.</p>'+contact_buttons('Записаться в MAX','Записаться ВКонтакте'))
+  body+=section('Как записаться','<p>Анонсы выходят в канале MAX. Чтобы обсудить участие и задать вопросы, напишите Алёне в личный чат.</p>'+contact_buttons('Записаться в MAX','Записаться ВКонтакте'))
  else:
   body+=section('Следующий шаг','<p>Уточним запрос, длительность, объём и стоимость до начала работы.</p>'+contact_buttons())
  body+=note('Сопровождение и образовательные консультации не заменяют медицинскую помощь. При противопоказаниях формат может не подойти; порядок отказа и возврата определяется условиями услуги.')
@@ -121,10 +127,10 @@ add('retreats','Ретриты с Хищницей','Будущие группо
 add('articles','Статьи и полезные материалы','Полные публикации Алёны в Дзене и материалы Дневника Хищницы.',hero('ЕСТЬ ЧТО ПОЧИТАТЬ','Мысли<br><em>со вкусом.</em>','Полные статьи собираю в Дзене. Здесь — путь к публикациям, которые можно спокойно прочитать и сохранить.','navy')+section('Длинные тексты —<br><em>в своём ритме.</em>',f'<p>Личный опыт, питание и повседневные привычки. Откройте канал, чтобы выбрать материал по интересующей теме.</p>{link("https://dzen.ru/carnivorelife","Читать в Дзене","button primary")}')+cta())
 FAQ_EXPERT='Нет. Я эксперт, практик и коуч по низкоуглеводному и кетогенному питанию, а также консультант по образу жизни. Я делюсь личным опытом и системными знаниями. Диагностика, интерпретация анализов и лечение относятся к компетенции врача.'
 FAQ_DURATION='Индивидуальное сопровождение длится от одного месяца. Продолжительность, объём поддержки, частота связи и стоимость согласуются до начала работы.'
-questions=[('С чего начать?','Напишите Алёне в сообщения сообщества ВКонтакте и расскажите о своём запросе. Можно выбрать личную консультацию или обсудить сопровождение.'),('Ты врач или диетолог?',FAQ_EXPERT),('Как долго длится сопровождение?',FAQ_DURATION),('Подходит ли карнивор всем?','Нет. При заболеваниях, беременности, приёме лекарств и других обстоятельствах изменения питания необходимо обсудить с лечащим врачом.'),('Есть ли гарантированный результат?','Нет. Истории участников отражают личный опыт. Реакция на питание и результаты индивидуальны.'),('Как узнать стоимость?','Условия каждой услуги уточняются до покупки. Для образовательной консультации по анализам заявлен диапазон 500–2 500 ₽.'),('Как попасть на встречу или ретрит?','Пока собираем интерес. Напишите Алёне; даты, программа и условия участия будут опубликованы в афише после подтверждения.')]
+questions=[('С чего начать?','Напишите Алёне в MAX и расскажите о своём запросе. Можно выбрать личную консультацию или обсудить сопровождение.'),('Ты врач или диетолог?',FAQ_EXPERT),('Как долго длится сопровождение?',FAQ_DURATION),('Подходит ли карнивор всем?','Нет. При заболеваниях, беременности, приёме лекарств и других обстоятельствах изменения питания необходимо обсудить с лечащим врачом.'),('Есть ли гарантированный результат?','Нет. Истории участников отражают личный опыт. Реакция на питание и результаты индивидуальны.'),('Как узнать стоимость?','Условия каждой услуги уточняются до покупки. Для образовательной консультации по анализам заявлен диапазон 500–2 500 ₽.'),('Как попасть на встречу или ретрит?','Пока собираем интерес. Напишите Алёне; даты, программа и условия участия будут опубликованы в афише после подтверждения.')]
 add('faq','Частые вопросы','Ответы о сопровождении, питании и будущих встречах с Алёной.',section('Можно <em>спросить?</em>','<div class="faq-list">'+''.join(f'<details><summary>{q}<span>+</span></summary><p>{a}</p></details>' for q,a in questions)+'</div>','БЕЗ НЕДОСКАЗАННОСТИ')+cta())
 email=CONFIG['business_email']
-add('contacts','Контакты и запись','Напишите Алёне в сообщения сообщества ВКонтакте или откройте её канал в MAX.',hero('Я НА СВЯЗИ','Начнём<br><em>с разговора.</em>','Укажите в сообщении интересующий формат и удобное время для связи.','emerald')+section('Реклама и сотрудничество',f'<p><a class="text-link" href="mailto:{email}">{email}</a></p>')+section('Социальные сети',social_links()))
+add('contacts','Контакты и запись','Откройте канал Алёны в MAX или напишите ей лично.',hero('Я НА СВЯЗИ','Начнём<br><em>с разговора.</em>','Укажите в сообщении интересующий формат и удобное время для связи.','emerald')+section('Реклама и сотрудничество',f'<p><a class="text-link" href="mailto:{email}">{email}</a></p>')+section('Социальные сети',social_links()))
 
 docs=CONFIG['documents']
 docsbody='<ul class="document-list">'+''.join(f'<li>{link(x["url"],e(x["title"]))}</li>' for x in docs)+'</ul>' if docs else '<p>Документы по выбранной услуге можно запросить у Алёны до оплаты: оферту, политику обработки персональных данных, необходимые согласия и условия возврата.</p>'+link(VK,'Получить документы ВКонтакте','button primary')
@@ -138,8 +144,6 @@ add_content(ROOT,PAGES,add,section)
 title,desc,body,theme=PAGES['articles']
 heading, articles=body.split('</section>',1)
 PAGES['articles']=(title,desc,heading+'</section>'+updates('articles','Новые статьи')+articles,theme)
-for page in ['marathons','events']:
- PAGES[page]=tuple(value.replace('data-updates="marathons"', 'data-updates="marathons" data-max="'+e(MAX_LINK,quote=True)+'" data-max-chat="'+('true' if MAX else 'false')+'" data-vk="'+e(VK,quote=True)+'"') if isinstance(value,str) else value for value in PAGES[page])
 add('editor','Материалы сайта','Редактор анонсов, статей и отзывов.', '<section class="content-section editor-page">'+(ROOT/'tools/editor-template.txt').read_text()+'</section>')
 (ROOT/'diary.html').write_text(f'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url={MAX_CHANNEL}"><title>Дневник Хищницы в MAX</title></head><body><main><h1><a href="{MAX_CHANNEL}">Открыть дневник в MAX</a></h1></main></body></html>')
 
