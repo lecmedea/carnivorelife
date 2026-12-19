@@ -42,8 +42,13 @@ function editorialCard(item, section) {
   }
   if (kind === 'marathons') {
     const buttons = editorialNode('div', '', 'contact-buttons');
-    for (const [href, label] of [[section.dataset.max, 'Записаться в MAX'], [section.dataset.vk, 'Записаться ВКонтакте']]) {
-      const button = editorialNode('a', label, 'button primary');
+    const maxChat = section.dataset.maxChat === 'true';
+    const links = [
+      [section.dataset.vk, 'Записаться ВКонтакте', 'button primary'],
+      [section.dataset.max, maxChat ? 'Записаться в MAX' : 'Канал в MAX', maxChat ? 'button primary' : 'button'],
+    ];
+    for (const [href, label, className] of links) {
+      const button = editorialNode('a', label, className);
       button.href = href;
       buttons.append(button);
     }

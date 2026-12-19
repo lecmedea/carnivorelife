@@ -6,6 +6,7 @@ import json,re
 ROOT=Path(__file__).resolve().parents[1]
 CONFIG=json.loads((ROOT/'site-config.json').read_text())
 MAX_CHANNEL=CONFIG['max_url'];MAX=CONFIG['max_message_url'];BASE=CONFIG['base_url']
+MAX_LINK=MAX or MAX_CHANNEL
 VK=CONFIG['vk_message_url']
 SOCIALS=CONFIG['socials']
 PAGES={}
@@ -16,7 +17,7 @@ def icon(name):
 def link(href,label,cls='text-link'):
  return f'<a class="{cls}" href="{e(href,quote=True)}">{label} {icon("arrow")}</a>'
 def contact_buttons(max_label='Написать в MAX', vk_label='Написать ВКонтакте'):
- return '<div class="contact-buttons">'+link(MAX,max_label,'button primary')+link(VK,vk_label,'button primary')+'</div>'
+ return '<div class="contact-buttons">'+link(VK,vk_label,'button primary')+link(MAX_LINK,max_label if MAX else 'Канал в MAX','button primary' if MAX else 'button')+'</div>'
 
 def social_links():
  return '<div class="socials">'+''.join(f'<a href="{e(url,quote=True)}">{icon(symbol) if symbol else ""}<span>{e(label)}</span></a>' for label,url,symbol in SOCIALS)+'</div>'
@@ -120,13 +121,13 @@ add('retreats','Ретриты с Хищницей','Будущие группо
 add('articles','Статьи и полезные материалы','Полные публикации Алёны в Дзене и материалы Дневника Хищницы.',hero('ЕСТЬ ЧТО ПОЧИТАТЬ','Мысли<br><em>со вкусом.</em>','Полные статьи собираю в Дзене. Здесь — путь к публикациям, которые можно спокойно прочитать и сохранить.','navy')+section('Длинные тексты —<br><em>в своём ритме.</em>',f'<p>Личный опыт, питание и повседневные привычки. Откройте канал, чтобы выбрать материал по интересующей теме.</p>{link("https://dzen.ru/carnivorelife","Читать в Дзене","button primary")}')+cta())
 FAQ_EXPERT='Нет. Я эксперт, практик и коуч по низкоуглеводному и кетогенному питанию, а также консультант по образу жизни. Я делюсь личным опытом и системными знаниями. Диагностика, интерпретация анализов и лечение относятся к компетенции врача.'
 FAQ_DURATION='Индивидуальное сопровождение длится от одного месяца. Продолжительность, объём поддержки, частота связи и стоимость согласуются до начала работы.'
-questions=[('С чего начать?','Напишите Алёне в MAX, расскажите о своём запросе. Можно выбрать личную консультацию или обсудить сопровождение.'),('Ты врач или диетолог?',FAQ_EXPERT),('Как долго длится сопровождение?',FAQ_DURATION),('Подходит ли карнивор всем?','Нет. При заболеваниях, беременности, приёме лекарств и других обстоятельствах изменения питания необходимо обсудить с лечащим врачом.'),('Есть ли гарантированный результат?','Нет. Истории участников отражают личный опыт. Реакция на питание и результаты индивидуальны.'),('Как узнать стоимость?','Условия каждой услуги уточняются до покупки. Для образовательной консультации по анализам заявлен диапазон 500–2 500 ₽.'),('Как попасть на встречу или ретрит?','Пока собираем интерес. Напишите Алёне; даты, программа и условия участия будут опубликованы в афише после подтверждения.')]
+questions=[('С чего начать?','Напишите Алёне в сообщения сообщества ВКонтакте и расскажите о своём запросе. Можно выбрать личную консультацию или обсудить сопровождение.'),('Ты врач или диетолог?',FAQ_EXPERT),('Как долго длится сопровождение?',FAQ_DURATION),('Подходит ли карнивор всем?','Нет. При заболеваниях, беременности, приёме лекарств и других обстоятельствах изменения питания необходимо обсудить с лечащим врачом.'),('Есть ли гарантированный результат?','Нет. Истории участников отражают личный опыт. Реакция на питание и результаты индивидуальны.'),('Как узнать стоимость?','Условия каждой услуги уточняются до покупки. Для образовательной консультации по анализам заявлен диапазон 500–2 500 ₽.'),('Как попасть на встречу или ретрит?','Пока собираем интерес. Напишите Алёне; даты, программа и условия участия будут опубликованы в афише после подтверждения.')]
 add('faq','Частые вопросы','Ответы о сопровождении, питании и будущих встречах с Алёной.',section('Можно <em>спросить?</em>','<div class="faq-list">'+''.join(f'<details><summary>{q}<span>+</span></summary><p>{a}</p></details>' for q,a in questions)+'</div>','БЕЗ НЕДОСКАЗАННОСТИ')+cta())
 email=CONFIG['business_email']
-add('contacts','Контакты и запись','Напишите Алёне в MAX или в сообщения сообщества ВКонтакте.',hero('Я НА СВЯЗИ','Начнём<br><em>с разговора.</em>','Укажите в сообщении интересующий формат и удобное время для связи.','emerald')+section('Реклама и сотрудничество',f'<p><a class="text-link" href="mailto:{email}">{email}</a></p>')+section('Социальные сети',social_links()))
+add('contacts','Контакты и запись','Напишите Алёне в сообщения сообщества ВКонтакте или откройте её канал в MAX.',hero('Я НА СВЯЗИ','Начнём<br><em>с разговора.</em>','Укажите в сообщении интересующий формат и удобное время для связи.','emerald')+section('Реклама и сотрудничество',f'<p><a class="text-link" href="mailto:{email}">{email}</a></p>')+section('Социальные сети',social_links()))
 
 docs=CONFIG['documents']
-docsbody='<ul class="document-list">'+''.join(f'<li>{link(x["url"],e(x["title"]))}</li>' for x in docs)+'</ul>' if docs else '<p>Документы по выбранной услуге можно запросить у Алёны до оплаты: оферту, политику обработки персональных данных, необходимые согласия и условия возврата.</p>'+link(MAX,'Получить документы','button primary')
+docsbody='<ul class="document-list">'+''.join(f'<li>{link(x["url"],e(x["title"]))}</li>' for x in docs)+'</ul>' if docs else '<p>Документы по выбранной услуге можно запросить у Алёны до оплаты: оферту, политику обработки персональных данных, необходимые согласия и условия возврата.</p>'+link(VK,'Получить документы ВКонтакте','button primary')
 add('documents','Документы и условия','Оферты, согласия и условия оказания услуг Дневника Хищницы.',section('Документы<br>и <em>условия.</em>',docsbody,'ДО ПРИНЯТИЯ РЕШЕНИЯ')+section('Анкеты перед началом работы','<p>Для участия в марафоне предусмотрена одна анкета: знакомство, опыт питания и ожидания. Медицинские документы через неё не передаются.</p>')+cta())
 
 from marathon_form import markup as marathon_markup
@@ -138,7 +139,7 @@ title,desc,body,theme=PAGES['articles']
 heading, articles=body.split('</section>',1)
 PAGES['articles']=(title,desc,heading+'</section>'+updates('articles','Новые статьи')+articles,theme)
 for page in ['marathons','events']:
- PAGES[page]=tuple(value.replace('data-updates="marathons"', 'data-updates="marathons" data-max="'+e(MAX,quote=True)+'" data-vk="'+e(VK,quote=True)+'"') if isinstance(value,str) else value for value in PAGES[page])
+ PAGES[page]=tuple(value.replace('data-updates="marathons"', 'data-updates="marathons" data-max="'+e(MAX_LINK,quote=True)+'" data-max-chat="'+('true' if MAX else 'false')+'" data-vk="'+e(VK,quote=True)+'"') if isinstance(value,str) else value for value in PAGES[page])
 add('editor','Материалы сайта','Редактор анонсов, статей и отзывов.', '<section class="content-section editor-page">'+(ROOT/'tools/editor-template.txt').read_text()+'</section>')
 (ROOT/'diary.html').write_text(f'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url={MAX_CHANNEL}"><title>Дневник Хищницы в MAX</title></head><body><main><h1><a href="{MAX_CHANNEL}">Открыть дневник в MAX</a></h1></main></body></html>')
 
@@ -155,9 +156,9 @@ if (ROOT/'tools/home-original.html').exists():
  home=home.replace('<link rel="stylesheet" href="style.css">','<link rel="canonical" href="'+BASE+'"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="luxury.css"><script src="ui.js" defer></script>')
  home=re.sub(r'<a class="skip"[^>]*>.*?</a>', '', home)
  home=re.sub(r'<header>.*?</header>',header(),home,flags=re.S)
- home=home.replace('https://t.me/alenaladushki',MAX).replace('напишите мне в Telegram','напишите мне в MAX')
+ home=home.replace('https://t.me/alenaladushki',VK).replace('напишите мне в Telegram','напишите мне ВКонтакте')
  home=home.replace('<b>42</b><span>посаженных дерева</span>','<b>Лично</b><span>внимание к вашему запросу</span>')
- home=home.replace('<a class="button primary" href="'+MAX+'" target="_blank" rel="noopener">Открыть дневник <span>↗</span></a>','<a class="button primary" href="individual.html">Личное сопровождение <span>↗</span></a>')
+ home=home.replace('<a class="button primary" href="'+VK+'" target="_blank" rel="noopener">Открыть дневник <span>↗</span></a>','<a class="button primary" href="individual.html">Личное сопровождение <span>↗</span></a>')
  home=home.replace('href="#story">Давайте знакомиться','href="about.html">Давайте знакомиться')
  from transformations import transformations
  home=home.replace('<section class="manifesto section"',transformations()+'<section class="manifesto section"',1)
@@ -165,8 +166,8 @@ if (ROOT/'tools/home-original.html').exists():
  home=re.sub(r'<figure class="photo hero-photo collision">.*?</figure>','',home,count=1,flags=re.S)
  home=home.replace('Стоимость и условия обсуждаем лично до начала работы.','Выберите формат и уточните условия до начала работы.')
  home=home.replace('Обсудить сопровождение <span>↗</span>','Подробнее о сопровождении <span>↗</span>',1)
- home=home.replace(f'<a href="{MAX}" target="_blank" rel="noopener" class="text-link">Подробнее о сопровождении', '<a href="individual.html" class="text-link">Подробнее о сопровождении',1)
- home=home.replace(f'<a href="{MAX}" target="_blank" rel="noopener" class="text-link">Узнать о ближайшей группе','<a href="marathons.html" class="text-link">Узнать о ближайшей группе',1)
+ home=home.replace(f'<a href="{VK}" target="_blank" rel="noopener" class="text-link">Подробнее о сопровождении', '<a href="individual.html" class="text-link">Подробнее о сопровождении',1)
+ home=home.replace(f'<a href="{VK}" target="_blank" rel="noopener" class="text-link">Узнать о ближайшей группе','<a href="marathons.html" class="text-link">Узнать о ближайшей группе',1)
  new=section('Встречи, которые<br><em>хочется ждать.</em>',cards(event_items),'АФИША · КЛУБ · РЕТРИТЫ')
  new+=section('Слова, которые <em>остаются.</em>','<div class="home-review-preview">'+''.join(f'<a class="review-frame" href="reviews.html"><img src="assets/reviews-redacted/review-{n}" alt="Скриншот отзыва с закрытыми личными данными" loading="lazy"></a>' for n in REVIEW_IMAGES[:3])+'</div>'+link('reviews.html','Войти в галерею отзывов','button primary'))
  home=home.replace('<section class="faq section">',new+'<section class="faq section">')
@@ -196,7 +197,7 @@ for path in ROOT.glob('*.html'):
  if path.stem=='articles':
   text=text.replace('<section class="content-section editorial-updates"', f'<section class="content-section"><p>{link(SOCIALS[3][1],"Читать новые публикации в Дзене","button primary")}</p></section><section class="content-section editorial-updates"',1)
  if path.stem in {'consent','privacy'}:
-  text=re.sub(r'(<a[^>]*href=")'+re.escape(MAX_CHANNEL)+r'("[^>]*>(?:<[^>]+>)*[^<]*(?:MAX|Алёне))',lambda m:m[1]+MAX+m[2],text)
+  text=re.sub(r'<a href="https://max\.ru/(?:id503410262979_biz|u/[^"]+)">MAX(?: проекта)?</a>',lambda m:f'<a href="{MAX or VK}">{"MAX" if MAX else "ВКонтакте"}</a>',text)
  for image in ['hero','photo1','photo2','photo3','photo4','photo5']:
   text=text.replace(image+'.jpg','assets/site/'+image+'.webp')
  if path.stem in {'questionnaire-marathon','editor'}:
