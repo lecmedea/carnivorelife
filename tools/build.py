@@ -11,6 +11,16 @@ SOCIALS=CONFIG['socials']
 PAGES={}
 NAV=[('about','Обо мне'),('services','Услуги'),('reviews','Отзывы'),('events','Афиша'),('club','Клуб'),('retreats','Ретриты')]
 
+CHAT_URLS='|'.join(re.escape(e(url,quote=True)) for url in (MAX,VK) if url)
+CHAT_LINK=re.compile(r'<a\b[^>]*\shref="(?:'+CHAT_URLS+r')"[^>]*>')
+
+def chat_link_in_new_tab(match):
+ anchor=match.group(0)
+ rel=re.search(r'\srel="([^"]*)"',anchor)
+ relations=dict.fromkeys((rel[1].split() if rel else [])+['noopener','noreferrer'])
+ anchor=re.sub(r'\s(?:target|rel)="[^"]*"','',anchor)
+ return anchor[:-1]+' target="_blank" rel="'+' '.join(relations)+'">'
+
 def icon(name):
  return f'<svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg?v=20261111-mobile-top2#{name}"></use></svg>'
 def link(href,label,cls='text-link'):
@@ -145,7 +155,7 @@ docsbody='<ul class="document-list">'+''.join(f'<li>{link(x["url"],e(x["title"])
 add('documents','Документы и условия','Оферты, согласия и условия оказания услуг Дневника Хищницы.',section('Документы<br>и <em>условия.</em>',docsbody,'ДО ПРИНЯТИЯ РЕШЕНИЯ')+section('Анкеты перед началом работы','<p>Для участия в марафоне предусмотрена одна анкета: знакомство, опыт питания и ожидания. Медицинские документы через неё не передаются.</p>')+cta())
 
 from marathon_form import markup as marathon_markup
-add('questionnaire-marathon','Анкета марафона','Заявка на участие: знакомство, опыт питания карнивор и ожидания от марафона.',section('Сначала обсудим участие','<p>Если у вас есть вопросы об участии, напишите Алёне до заполнения анкеты.</p>'+contact_buttons())+marathon_markup(ROOT,MAX))
+add('questionnaire-marathon','Анкета марафона','Заявка на участие: знакомство, опыт питания карнивор и ожидания от марафона.',marathon_markup(ROOT,MAX))
 
 from content_pages import add_content
 add_content(ROOT,PAGES,add,section)
@@ -281,7 +291,7 @@ for path in ROOT.glob('*.html'):
   seen_assets.add(tag)
   return tag
  text=re.sub(r'<link[^>]*href="[^"]+\.css(?:\?[^"]*)?"[^>]*>|<script[^>]*src="[^"]+"[^>]*></script>',unique_asset,text)
- path.write_text(text)
+ path.write_text(CHAT_LINK.sub(chat_link_in_new_tab,text))
 # Append privacy routes to the sitemap without duplication.
 sitemap=(ROOT/'sitemap.xml').read_text()
 sitemap=sitemap.replace('</urlset>',''.join('<url><loc>'+BASE+slug+'.html</loc></url>' for slug in privacy_slugs)+'</urlset>')

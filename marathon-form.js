@@ -6,26 +6,18 @@
 
   const status = document.querySelector('#marathon-status');
   const error = document.querySelector('#marathon-error');
-  const send = document.querySelector('#marathon-send');
   const save = document.querySelector('#marathon-pdf');
-  const delivery = document.querySelector('#marathon-delivery');
-  const next = document.querySelector('#marathon-next');
   const download = document.querySelector('#marathon-download');
-  const chat = document.querySelector('#marathon-chat');
-  const shareOption = document.querySelector('#marathon-share-option');
-  const share = document.querySelector('#marathon-share');
   const jsPDF = window.jspdf?.jsPDF;
 
-  let file;
   let objectUrl;
   let fontBase64;
 
   function clearPdf() {
     if (objectUrl) URL.revokeObjectURL(objectUrl);
     objectUrl = undefined;
-    file = undefined;
-    delivery.hidden = true;
     download.removeAttribute('href');
+    status.hidden = true;
   }
 
   function readApplication() {
@@ -38,50 +30,33 @@
     }));
   }
 
-  function downloadApplication(openChat) {
-    error.textContent = '';
-    if (!form.reportValidity()) return;
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (save.disabled) return;
 
+    error.textContent = '';
     try {
-      if (!file) {
-        const date = new Date().toLocaleDateString('ru-RU');
-        const bytes = createMarathonPdf(jsPDF, fontBase64, readApplication(), date);
-        file = new File([bytes], 'anketa-marafona.pdf', { type: 'application/pdf' });
-        objectUrl = URL.createObjectURL(file);
+      if (!objectUrl) {
+        const now = new Date();
+        const bytes = createMarathonPdf(jsPDF, fontBase64, readApplication(), now.toLocaleDateString('ru-RU'));
+        const stamp = now.toISOString().slice(0, 19).replace('T', '-').replace(/:/g, '');
+        download.download = 'anketa-marafona-' + stamp + '.pdf';
+        objectUrl = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }));
         download.href = objectUrl;
       }
 
-      shareOption.hidden = !(navigator.share && navigator.canShare?.({ files: [file] }));
-      delivery.hidden = false;
-      next.textContent = 'PDF готов. Прикрепите файл из загрузок в личном чате Алёны и нажмите «Отправить».';
       download.click();
-      if (openChat) chat.click();
+      status.hidden = false;
+      status.textContent = 'PDF готов. Проверьте папку «Загрузки».';
     } catch {
       error.textContent = 'Не удалось создать PDF. Ответы остались в анкете. Попробуйте ещё раз.';
     }
-  }
-
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    if (!send.disabled) downloadApplication(true);
   });
-  save.addEventListener('click', () => downloadApplication(false));
+
   form.addEventListener('input', clearPdf);
   window.addEventListener('pagehide', () => {
     form.reset();
     clearPdf();
-  });
-
-  share.addEventListener('click', async () => {
-    if (!file) return;
-    error.textContent = '';
-    try {
-      await navigator.share({ files: [file] });
-    } catch (failure) {
-      if (failure.name !== 'AbortError') {
-        next.textContent = 'Откройте личный чат Алёны и прикрепите PDF из загрузок.';
-      }
-    }
   });
 
   try {
@@ -94,10 +69,8 @@
       binary += String.fromCharCode(...bytes.subarray(offset, offset + 8192));
     }
     fontBase64 = btoa(binary);
-    send.disabled = false;
     save.disabled = false;
-    status.textContent = 'Кнопка «Отправить Алёне в MAX» скачает PDF и откроет её личный чат. Прикрепите файл в чате и отправьте сообщение.';
   } catch {
-    status.textContent = 'Не удалось подготовить PDF. Обновите страницу и попробуйте снова.';
+    error.textContent = 'Не удалось подготовить PDF. Обновите страницу и попробуйте снова.';
   }
 })();

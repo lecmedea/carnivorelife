@@ -4,10 +4,11 @@ from urllib.parse import urlparse,unquote
 import unittest,re,json
 ROOT=Path(__file__).resolve().parents[1]
 class Links(HTMLParser):
- def __init__(self):super().__init__();self.links=[];self.ids=[];self.h1=0
+ def __init__(self):super().__init__();self.links=[];self.ids=[];self.anchors=[];self.h1=0
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
   if 'id' in a:self.ids.append(a['id'])
+  if tag=='a':self.anchors.append(a)
   if tag=='h1':self.h1+=1
   for key in ('href','src'):
    if key in a:self.links.append(a[key])
@@ -16,9 +17,17 @@ class SiteChecks(unittest.TestCase):
   for page in ['about','services','individual','marathons','menu','consultation','analyses','reviews','nutrition','diary','articles','food','faq','contacts','events','club','retreats','documents','questionnaire-marathon']:
    self.assertTrue((ROOT/f'{page}.html').exists(),page)
  def test_links_and_images_resolve(self):
+  config=json.loads((ROOT/'site-config.json').read_text())
+  chats={config['max_message_url'],config['vk_message_url']}
+  found=set()
   for path in ROOT.glob('*.html'):
    p=Links();p.feed(path.read_text());self.assertEqual(p.h1,1,path.name)
    self.assertEqual(len(p.ids),len(set(p.ids)),path.name)
+   for anchor in p.anchors:
+    if anchor.get('href') in chats:
+     found.add(anchor['href'])
+     self.assertEqual(anchor.get('target'),'_blank',path.name)
+     self.assertTrue({'noopener','noreferrer'}.issubset(anchor.get('rel','').split()),path.name)
    for link in p.links:
     u=urlparse(link)
     if u.scheme or link.startswith('//'):continue
@@ -26,6 +35,7 @@ class SiteChecks(unittest.TestCase):
     self.assertTrue(target.exists(),f'{path.name}: {link}')
     if u.fragment and target.suffix=='.html':
      t=Links();t.feed(target.read_text());self.assertIn(u.fragment,t.ids,f'{path.name}: {link}')
+  self.assertEqual(found,chats)
  def test_real_review_assets_exist(self):
   self.assertGreaterEqual(len(list((ROOT/'assets/reviews-redacted').glob('*.webp'))),20)
  def test_shared_navigation_and_clear_hero(self):
