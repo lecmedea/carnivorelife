@@ -88,14 +88,22 @@ def add(slug,title,desc,body,theme='light'):
  PAGES[slug]=(title,desc,body,theme)
 REVIEW_QUOTES=json.loads((ROOT/'review-quotes.json').read_text())
 REVIEW_CATALOG=json.loads((ROOT/'review-catalog.json').read_text())['items']
-REVIEW_IMAGES=[item['image'] for item in REVIEW_CATALOG[:7]]
+FEATURED_REVIEWS=REVIEW_CATALOG[:7]
 EXTRA_REVIEWS=REVIEW_CATALOG[7:]
 def review_card(item,i=0):
  n=item['image']
  parts=','.join(item.get('continued_in', []))
- return f'<figure class="salon-frame frame-{i+1} finish-{i%4}"><a href="assets/reviews-redacted/review-{n}" data-review="{n}" data-review-parts="{parts}" aria-label="Увеличить отзыв {i+1}"><span class="frame-mat"><img src="assets/reviews-redacted/review-{n}" alt="Скриншот отзыва {i+1}, личные данные скрыты" loading="{"eager" if i<7 else "lazy"}" decoding="async"></span><span class="frame-zoom">{icon("arrow")}<span>Читать отзыв {i+1}</span></span></a></figure>'
+ w,h=item['width'],item['height']
+ return f'<figure class="salon-frame frame-{i+1} finish-{i%4}"><a href="assets/reviews-redacted/review-{n}" style="--image-ratio:{w/h:.8f}" data-review="{n}" data-review-parts="{parts}" aria-label="Увеличить отзыв {i+1}"><span class="frame-mat"><img src="assets/reviews-redacted/review-{n}" alt="Скриншот отзыва {i+1}, личные данные скрыты" width="{w}" height="{h}" loading="{"eager" if i<7 else "lazy"}" decoding="async"></span><span class="frame-zoom">{icon("arrow")}<span>Читать отзыв {i+1}</span></span></a></figure>'
+def home_review_markup():
+ frames=[]
+ for item in REVIEW_CATALOG[:3]:
+  w,h=item['width'],item['height']
+  frames.append(f'<a class="review-frame" href="reviews.html" style="--image-ratio:{w/h:.8f}"><img src="assets/reviews-redacted/review-{item["image"]}" alt="Скриншот отзыва с закрытыми личными данными" width="{w}" height="{h}" loading="lazy"></a>')
+ return '<div class="home-review-preview">'+''.join(frames)+'</div>'
+
 def reviews_markup():
- return '<section class="salon-section palace-room" aria-label="Картинная галерея отзывов"><div class="salon-stage"><div class="pendant pendant-1"><span class="lamp-beam" aria-hidden="true"></span><button class="lamp-button" type="button" aria-label="Покачать светильник 1"><img src="assets/palace-lantern.webp" alt="" width="724" height="2172"><span class="lamp-flame" aria-hidden="true"></span></button></div><div class="pendant pendant-2"><span class="lamp-beam" aria-hidden="true"></span><button class="lamp-button" type="button" aria-label="Покачать светильник 2"><img src="assets/palace-lantern.webp" alt="" width="724" height="2172"><span class="lamp-flame" aria-hidden="true"></span></button></div><div class="salon-wall">'+''.join(review_card(n,i) for i,n in enumerate(REVIEW_CATALOG[:7]))+'</div><div class="salon-host" aria-hidden="true">'+'<img class="salon-portrait" src="assets/alena-reviews-complete.webp" alt="" width="1024" height="1536">'+'</div><div class="room-light" aria-hidden="true"></div></div><p class="salon-signature">Галерея тёплых слов</p><div class="salon-continuation" aria-label="Продолжение галереи">'+''.join(review_card(n,i+len(REVIEW_IMAGES)) for i,n in enumerate(EXTRA_REVIEWS))+'</div></section><dialog id="review-dialog" class="review-dialog" aria-label="Просмотр отзыва"><div class="review-toolbar"><span id="review-counter" aria-live="polite"></span><button type="button" class="review-size" aria-pressed="false">Увеличить</button><button type="button" class="review-close" aria-label="Закрыть отзыв">'+icon('close')+'</button></div><div class="review-scroll"><img id="review-full" alt="Увеличенный скриншот отзыва" decoding="sync"><p id="review-status" role="status"></p><div id="review-parts"></div></div><div class="review-controls"><button type="button" data-review-step="-1" aria-label="Предыдущий отзыв">'+icon('back')+'<span>Предыдущий</span></button><button type="button" data-review-step="1" aria-label="Следующий отзыв"><span>Следующий</span>'+icon('next')+'</button></div></dialog>'
+ return '<section class="salon-section palace-room" aria-label="Картинная галерея отзывов"><div class="salon-stage"><div class="pendant pendant-1"><span class="lamp-beam" aria-hidden="true"></span><button class="lamp-button" type="button" aria-label="Покачать светильник 1"><img src="assets/palace-lantern.webp" alt="" width="724" height="2172"><span class="lamp-flame" aria-hidden="true"></span></button></div><div class="pendant pendant-2"><span class="lamp-beam" aria-hidden="true"></span><button class="lamp-button" type="button" aria-label="Покачать светильник 2"><img src="assets/palace-lantern.webp" alt="" width="724" height="2172"><span class="lamp-flame" aria-hidden="true"></span></button></div><div class="salon-wall">'+''.join(review_card(n,i) for i,n in enumerate(FEATURED_REVIEWS))+'</div><div class="salon-host" aria-hidden="true">'+'<img class="salon-portrait" src="assets/alena-reviews-complete.webp" alt="" width="1024" height="1536">'+'</div><div class="room-light" aria-hidden="true"></div></div><p class="salon-signature">Галерея тёплых слов</p><div class="salon-continuation" aria-label="Продолжение галереи">'+''.join(review_card(n,i+len(FEATURED_REVIEWS)) for i,n in enumerate(EXTRA_REVIEWS))+'</div></section><dialog id="review-dialog" class="review-dialog" aria-label="Просмотр отзыва"><div class="review-toolbar"><span id="review-counter" aria-live="polite"></span><button type="button" class="review-size" aria-pressed="false">Увеличить</button><button type="button" class="review-close" aria-label="Закрыть отзыв">'+icon('close')+'</button></div><div class="review-scroll"><img id="review-full" alt="Увеличенный скриншот отзыва" decoding="sync"><p id="review-status" role="status"></p><div id="review-parts"></div></div><div class="review-controls"><button type="button" data-review-step="-1" aria-label="Предыдущий отзыв">'+icon('back')+'<span>Предыдущий</span></button><button type="button" data-review-step="1" aria-label="Следующий отзыв"><span>Следующий</span>'+icon('next')+'</button></div></dialog>'
 
 def updates(kind,title):
  actions=''
@@ -173,7 +181,7 @@ if (ROOT/'tools/home-original.html').exists():
  home=home.replace(f'<a href="{VK}" target="_blank" rel="noopener" class="text-link">Подробнее о сопровождении', '<a href="individual.html" class="text-link">Подробнее о сопровождении',1)
  home=home.replace(f'<a href="{VK}" target="_blank" rel="noopener" class="text-link">Узнать о ближайшей группе','<a href="marathons.html" class="text-link">Узнать о ближайшей группе',1)
  new=section('Встречи, которые<br><em>хочется ждать.</em>',cards(event_items),'АФИША · КЛУБ · РЕТРИТЫ')
- new+=section('Слова, которые <em>остаются.</em>','<div class="home-review-preview">'+''.join(f'<a class="review-frame" href="reviews.html"><img src="assets/reviews-redacted/review-{n}" alt="Скриншот отзыва с закрытыми личными данными" loading="lazy"></a>' for n in REVIEW_IMAGES[:3])+'</div>'+link('reviews.html','Войти в галерею отзывов','button primary'))
+ new+=section('Слова, которые <em>остаются.</em>',home_review_markup()+link('reviews.html','Войти в галерею отзывов','button primary'))
  home=home.replace('<section class="faq section">',new+'<section class="faq section">')
  home=re.sub(r'<footer>.*?</footer>',footer(),home,flags=re.S)
  # Keep the personal easter egg safely isolated from page functionality.
@@ -222,6 +230,7 @@ for path in ROOT.glob('*.html'):
  if path.stem=='index':
   for title,answer in [('Ты врач или диетолог?',FAQ_EXPERT),('Как долго длится сопровождение?',FAQ_DURATION)]:
    text=re.sub(r'(<summary>'+re.escape(title)+r'.*?</summary>)<p>.*?</p>',lambda m:m[1]+'<p>'+answer+'</p>',text)
+  text=re.sub(r'<div class="home-review-preview">.*?</div>',lambda m:home_review_markup(),text,flags=re.S)
   if 'id="home-diary-link"' not in text:
    text=text.replace('<section class="journal section" id="diary">','<section class="journal section" id="diary"><div id="home-diary-link" class="contact-buttons">'+link(MAX_CHANNEL,'Мой дневник в MAX','button primary')+'</div>')
   text=text.replace('Ближайший набор, программа и условия — у Алёны. Дата следующей группы будет опубликована после подтверждения.',event_items[0][2])
@@ -253,7 +262,7 @@ for path in ROOT.glob('*.html'):
  text=text.replace('href="logo.svg"','href="favicon.svg?v=lion-2"') if '<link rel="icon" href="logo.svg"' in text else text
  for asset in ['style.css','luxury.css','icons.css','privacy.css','ui.js','app.js','liquid-physics.js','privacy.js','intake.js','commerce.js','scroll-top.js']:
   text=text.replace('="'+asset+'"','="'+asset+'?v=20261111-mobile-top2"')
- text=text.replace('luxury.css?v=20261111-mobile-top2','luxury.css?v=20261219-v1').replace('app.js?v=20261111-mobile-top2','app.js?v=20261204-v1').replace('liquid-physics.js?v=20261111-mobile-top2','liquid-physics.js?v=20261203-v2').replace('salon.css?v=20261111-mobile-top2','salon.css?v=20261219-v1')
+ text=text.replace('luxury.css?v=20261111-mobile-top2','luxury.css?v=20261219-v2').replace('app.js?v=20261111-mobile-top2','app.js?v=20261204-v1').replace('liquid-physics.js?v=20261111-mobile-top2','liquid-physics.js?v=20261203-v2').replace('salon.css?v=20261111-mobile-top2','salon.css?v=20261219-v2')
  text=text.replace('style.css?v=20261111-mobile-top2','style.css?v=20261204-v1')
  text=text.replace('ui.js?v=20261111-mobile-top2','ui.js?v=20261219-v1')
  text=re.sub(r'(assets/services/alena-(?:marathons|analyses)\.webp)(?:\?v=[^"]*)?',r'\1?v=20261204-v1',text)

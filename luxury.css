@@ -108,11 +108,15 @@
 /* All four comparisons share the same rows and frame dimensions. */
 .transformation-mosaic{align-items:stretch}
 .transformation-pair{display:grid;grid-template-rows:auto 1fr}
-.transformation-duo .transformation-photo{aspect-ratio:auto;height:520px;background:#30261f}
+.transformation-duo .transformation-photo{width:100%;min-width:0;height:auto;max-height:580px;aspect-ratio:1/2}
 .transformation-archive{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:26px}
-.transformation-archive .transformation-photo{aspect-ratio:1}.transformation-archive figcaption{display:none}
-@media(min-width:1500px){.transformation-duo .transformation-photo{height:580px}}
-@media(max-width:700px){.transformation-duo .transformation-photo{height:410px}.transformation-archive{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:20px}.service-scene-thumb{height:200px}}
+.transformation-archive .transformation-photo{aspect-ratio:4/5}.transformation-archive figcaption{display:none}
+@media(max-width:700px){
+ .transformation-archive{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:20px}
+ .transformation-archive .transformation-photo{grid-column:span 2}
+ .transformation-archive .transformation-photo:last-child{grid-column:3/span 2}
+ .service-scene-thumb{height:200px}
+}
 
 @media(max-width:700px){.fashion-stage:has(>.service-scene){height:auto}.fashion-stage>.service-scene{height:auto;object-position:center top}}
 
@@ -148,3 +152,13 @@
 .editor-form .contact-buttons{margin-top:.55rem}
 .editor-page summary{cursor:pointer;text-decoration:underline}
 .editor-page textarea{resize:vertical}
+
+/* Keep the complete portrait visible inside the home page photo frames. */
+#story .photo img,#diary .photo img{object-fit:contain;object-position:center;background:#f9f8f5}
+
+/* Home previews keep their dark and gold frames at each screenshot's proportions. */
+.home-review-preview{align-items:start;justify-items:center}
+.home-review-preview .review-frame{--preview-trim:17px;margin:0;width:min(100%,calc(320px*var(--image-ratio,1) + 2*var(--preview-trim)))}
+.home-review-preview .review-frame img{width:100%;height:auto}
+@media(max-width:900px){.home-review-preview .review-frame{--preview-trim:9px}}
+@media(max-width:600px){.home-review-preview .review-frame{width:min(100%,calc(300px*var(--image-ratio,1) + 2*var(--preview-trim)))}}

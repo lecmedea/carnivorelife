@@ -8,7 +8,9 @@
       "continued_in": [
         "07-gallery.webp",
         "06-gallery.webp"
-      ]
+      ],
+      "width": 640,
+      "height": 1920
     },
     {
       "image": "11-gallery.webp",
@@ -17,104 +19,142 @@
       "existing": true,
       "continued_in": [
         "source-28.webp"
-      ]
+      ],
+      "width": 890,
+      "height": 1768
     },
     {
       "image": "10-gallery.webp",
       "source": "IMG_20261110_144606_317.jpg",
       "source_index": 21,
-      "existing": true
+      "existing": true,
+      "width": 946,
+      "height": 1662
     },
     {
       "image": "16-gallery.webp",
       "source": "IMG_20261110_144536_593.jpg",
       "source_index": 1,
-      "existing": true
+      "existing": true,
+      "width": 978,
+      "height": 1608
     },
     {
       "image": "17-gallery.webp",
       "source": "IMG_20261110_144536_612.jpg",
       "source_index": 6,
-      "existing": true
+      "existing": true,
+      "width": 852,
+      "height": 1847
     },
     {
       "image": "18-gallery.webp",
       "source": "IMG_20261110_144536_604.jpg",
       "source_index": 4,
-      "existing": true
+      "existing": true,
+      "width": 852,
+      "height": 1847
     },
     {
       "image": "source-08.webp",
       "source": "IMG_20261110_144536_629.jpg",
-      "source_index": 8
+      "source_index": 8,
+      "width": 1600,
+      "height": 1600
     },
     {
       "image": "source-12.webp",
       "source": "IMG_20261110_144552_134.jpg",
-      "source_index": 12
+      "source_index": 12,
+      "width": 886,
+      "height": 1920
     },
     {
       "image": "19-gallery.webp",
       "source": "IMG_20261110_144606_287.jpg",
       "source_index": 18,
-      "existing": true
+      "existing": true,
+      "width": 1290,
+      "height": 540
     },
     {
       "image": "20-gallery.webp",
       "source": "IMG_20261110_144606_297.jpg",
       "source_index": 19,
-      "existing": true
+      "existing": true,
+      "width": 924,
+      "height": 696
     },
     {
       "image": "source-23.webp",
       "source": "IMG_20261110_144606_322.jpg",
-      "source_index": 23
+      "source_index": 23,
+      "width": 917,
+      "height": 1548
     },
     {
       "image": "22-gallery.webp",
       "source": "IMG_20261110_144606_334.jpg",
       "source_index": 25,
-      "existing": true
+      "existing": true,
+      "width": 932,
+      "height": 1901
     },
     {
       "image": "source-29.webp",
       "source": "IMG_20261110_144617_895.jpg",
-      "source_index": 29
+      "source_index": 29,
+      "width": 1034,
+      "height": 1920
     },
     {
       "image": "source-30.webp",
       "source": "IMG_20261110_144617_899.jpg",
-      "source_index": 30
+      "source_index": 30,
+      "width": 1050,
+      "height": 1920
     },
     {
       "image": "source-31.webp",
       "source": "IMG_20261110_144617_908.jpg",
-      "source_index": 31
+      "source_index": 31,
+      "width": 962,
+      "height": 1920
     },
     {
       "image": "source-32.webp",
       "source": "IMG_20261110_144617_913.jpg",
-      "source_index": 32
+      "source_index": 32,
+      "width": 1290,
+      "height": 666
     },
     {
       "image": "source-33.webp",
       "source": "IMG_20261110_144617_914.jpg",
-      "source_index": 33
+      "source_index": 33,
+      "width": 954,
+      "height": 1920
     },
     {
       "image": "source-35.webp",
       "source": "IMG_20261110_144617_927.jpg",
-      "source_index": 35
+      "source_index": 35,
+      "width": 938,
+      "height": 1920
     },
     {
       "image": "source-36.webp",
       "source": "IMG_20261110_144628_590.jpg",
-      "source_index": 36
+      "source_index": 36,
+      "width": 1290,
+      "height": 219
     },
     {
       "image": "source-39.webp",
       "source": "IMG_20261110_144628_615.jpg",
-      "source_index": 39
+      "source_index": 39,
+      "width": 886,
+      "height": 1920
     }
   ]
 }
